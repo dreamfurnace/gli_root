@@ -1,0 +1,220 @@
+account_id,start_inclusive,end_exclusive,service,record_type,metric,amount,currency,estimated
+917891822317,2025-10-01,2025-11-01,AWS Certificate Manager,Usage,UnblendedCost,0,USD,false
+917891822317,2025-10-01,2025-11-01,AWS Cost Explorer,Usage,UnblendedCost,0.02,USD,false
+917891822317,2025-10-01,2025-11-01,AWS Glue,Usage,UnblendedCost,0,USD,false
+917891822317,2025-10-01,2025-11-01,AWS Key Management Service,Usage,UnblendedCost,0,USD,false
+917891822317,2025-10-01,2025-11-01,AWS Secrets Manager,Usage,UnblendedCost,0.4637508528,USD,false
+917891822317,2025-10-01,2025-11-01,Amazon CloudFront,Usage,UnblendedCost,0,USD,false
+917891822317,2025-10-01,2025-11-01,Amazon EC2 Container Registry (ECR),Usage,UnblendedCost,0.120325114,USD,false
+917891822317,2025-10-01,2025-11-01,EC2 - Other,Usage,UnblendedCost,1.4243996029,USD,false
+917891822317,2025-10-01,2025-11-01,Amazon Elastic Compute Cloud - Compute,Credit,UnblendedCost,-238.1001834077,USD,false
+917891822317,2025-10-01,2025-11-01,Amazon Elastic Compute Cloud - Compute,Usage,UnblendedCost,258.2636802643,USD,false
+917891822317,2025-10-01,2025-11-01,Amazon Elastic Container Service,Usage,UnblendedCost,76.7189233217,USD,false
+917891822317,2025-10-01,2025-11-01,Amazon Elastic Load Balancing,Usage,UnblendedCost,20.0774871381,USD,false
+917891822317,2025-10-01,2025-11-01,Amazon Location Service,Usage,UnblendedCost,0,USD,false
+917891822317,2025-10-01,2025-11-01,Amazon Relational Database Service,Usage,UnblendedCost,130.2413364091,USD,false
+917891822317,2025-10-01,2025-11-01,Amazon Route 53,Usage,UnblendedCost,0.503658,USD,false
+917891822317,2025-10-01,2025-11-01,Amazon Simple Notification Service,Usage,UnblendedCost,0,USD,false
+917891822317,2025-10-01,2025-11-01,Amazon Simple Queue Service,Usage,UnblendedCost,0,USD,false
+917891822317,2025-10-01,2025-11-01,Amazon Simple Storage Service,Usage,UnblendedCost,0.0183494884,USD,false
+917891822317,2025-10-01,2025-11-01,Amazon Virtual Private Cloud,Usage,UnblendedCost,25.613028245,USD,false
+917891822317,2025-10-01,2025-11-01,AmazonCloudWatch,Usage,UnblendedCost,0,USD,false
+917891822317,2025-10-01,2025-11-01,Tax,Tax,UnblendedCost,27.53,USD,false
+917891822317,2025-11-01,2025-12-01,AWS Certificate Manager,Usage,UnblendedCost,0,USD,false
+917891822317,2025-11-01,2025-12-01,AWS Glue,Usage,UnblendedCost,0,USD,false
+917891822317,2025-11-01,2025-12-01,AWS Key Management Service,Usage,UnblendedCost,0,USD,false
+917891822317,2025-11-01,2025-12-01,AWS Secrets Manager,Usage,UnblendedCost,1.1592569922,USD,false
+917891822317,2025-11-01,2025-12-01,Amazon CloudFront,Usage,UnblendedCost,0,USD,false
+917891822317,2025-11-01,2025-12-01,Amazon EC2 Container Registry (ECR),Usage,UnblendedCost,0.1881684163,USD,false
+917891822317,2025-11-01,2025-12-01,EC2 - Other,Usage,UnblendedCost,3.3633325107,USD,false
+917891822317,2025-11-01,2025-12-01,Amazon Elastic Compute Cloud - Compute,Usage,UnblendedCost,591.2064,USD,false
+917891822317,2025-11-01,2025-12-01,Amazon Elastic Container Service,Usage,UnblendedCost,155.9487217106,USD,false
+917891822317,2025-11-01,2025-12-01,Amazon Elastic Load Balancing,Usage,UnblendedCost,32.411297394,USD,false
+917891822317,2025-11-01,2025-12-01,Amazon Location Service,Usage,UnblendedCost,0,USD,false
+917891822317,2025-11-01,2025-12-01,Amazon Relational Database Service,Usage,UnblendedCost,209.740000032,USD,false
+917891822317,2025-11-01,2025-12-01,Amazon Route 53,Usage,UnblendedCost,1.5092568,USD,false
+917891822317,2025-11-01,2025-12-01,Amazon Simple Notification Service,Usage,UnblendedCost,0,USD,false
+917891822317,2025-11-01,2025-12-01,Amazon Simple Queue Service,Usage,UnblendedCost,0,USD,false
+917891822317,2025-11-01,2025-12-01,Amazon Simple Storage Service,Usage,UnblendedCost,0.0269740003,USD,false
+917891822317,2025-11-01,2025-12-01,Amazon Virtual Private Cloud,Usage,UnblendedCost,46.66577306,USD,false
+917891822317,2025-11-01,2025-12-01,AmazonCloudWatch,Usage,UnblendedCost,0,USD,false
+917891822317,2025-11-01,2025-12-01,Tax,Tax,UnblendedCost,104.22,USD,false
+917891822317,2025-12-01,2026-01-01,AWS Cost Explorer,Usage,UnblendedCost,0.01,USD,false
+917891822317,2025-12-01,2026-01-01,AWS Glue,Usage,UnblendedCost,0,USD,false
+917891822317,2025-12-01,2026-01-01,AWS Key Management Service,Usage,UnblendedCost,0,USD,false
+917891822317,2025-12-01,2026-01-01,AWS Secrets Manager,Usage,UnblendedCost,1.2000899808,USD,false
+917891822317,2025-12-01,2026-01-01,Amazon CloudFront,Usage,UnblendedCost,3.4E-9,USD,false
+917891822317,2025-12-01,2026-01-01,Amazon EC2 Container Registry (ECR),Usage,UnblendedCost,0.1858838624,USD,false
+917891822317,2025-12-01,2026-01-01,EC2 - Other,Usage,UnblendedCost,14.4612003038,USD,false
+917891822317,2025-12-01,2026-01-01,Amazon Elastic Compute Cloud - Compute,Usage,UnblendedCost,832.7898208193,USD,false
+917891822317,2025-12-01,2026-01-01,Amazon Elastic Container Service,Usage,UnblendedCost,156.8986001162,USD,false
+917891822317,2025-12-01,2026-01-01,Amazon Elastic Load Balancing,Usage,UnblendedCost,33.490624411,USD,false
+917891822317,2025-12-01,2026-01-01,Amazon Location Service,Usage,UnblendedCost,0,USD,false
+917891822317,2025-12-01,2026-01-01,Amazon Relational Database Service,Usage,UnblendedCost,216.4599999888,USD,false
+917891822317,2025-12-01,2026-01-01,Amazon Route 53,Usage,UnblendedCost,1.5227972,USD,false
+917891822317,2025-12-01,2026-01-01,Amazon Simple Notification Service,Usage,UnblendedCost,0,USD,false
+917891822317,2025-12-01,2026-01-01,Amazon Simple Queue Service,Usage,UnblendedCost,0,USD,false
+917891822317,2025-12-01,2026-01-01,Amazon Simple Storage Service,Usage,UnblendedCost,0.0327288674,USD,false
+917891822317,2025-12-01,2026-01-01,Amazon Virtual Private Cloud,Usage,UnblendedCost,46.368347915,USD,false
+917891822317,2025-12-01,2026-01-01,AmazonCloudWatch,Usage,UnblendedCost,0,USD,false
+917891822317,2025-12-01,2026-01-01,Tax,Tax,UnblendedCost,130.36,USD,false
+917891822317,2026-01-01,2026-02-01,AWS Glue,Usage,UnblendedCost,0,USD,false
+917891822317,2026-01-01,2026-02-01,AWS Key Management Service,Usage,UnblendedCost,0,USD,false
+917891822317,2026-01-01,2026-02-01,AWS Secrets Manager,Usage,UnblendedCost,1.2000749808,USD,false
+917891822317,2026-01-01,2026-02-01,Amazon CloudFront,Usage,UnblendedCost,2.81E-8,USD,false
+917891822317,2026-01-01,2026-02-01,Amazon EC2 Container Registry (ECR),Usage,UnblendedCost,0.1956886593,USD,false
+917891822317,2026-01-01,2026-02-01,EC2 - Other,Usage,UnblendedCost,34.0093613349,USD,false
+917891822317,2026-01-01,2026-02-01,Amazon Elastic Compute Cloud - Compute,Usage,UnblendedCost,610.91328,USD,false
+917891822317,2026-01-01,2026-02-01,Amazon Elastic Container Service,Usage,UnblendedCost,143.6387871375,USD,false
+917891822317,2026-01-01,2026-02-01,Amazon Elastic Load Balancing,Usage,UnblendedCost,33.5012859694,USD,false
+917891822317,2026-01-01,2026-02-01,Amazon Relational Database Service,Usage,UnblendedCost,216.4599999888,USD,false
+917891822317,2026-01-01,2026-02-01,Amazon Route 53,Usage,UnblendedCost,1.512874,USD,false
+917891822317,2026-01-01,2026-02-01,Amazon Simple Notification Service,Usage,UnblendedCost,0,USD,false
+917891822317,2026-01-01,2026-02-01,Amazon Simple Queue Service,Usage,UnblendedCost,0,USD,false
+917891822317,2026-01-01,2026-02-01,Amazon Simple Storage Service,Usage,UnblendedCost,0.0274836333,USD,false
+917891822317,2026-01-01,2026-02-01,Amazon Virtual Private Cloud,Usage,UnblendedCost,42.440569485,USD,false
+917891822317,2026-01-01,2026-02-01,AmazonCloudWatch,Usage,UnblendedCost,0,USD,false
+917891822317,2026-01-01,2026-02-01,Tax,Tax,UnblendedCost,108.4,USD,false
+917891822317,2026-02-01,2026-03-01,AWS Glue,Usage,UnblendedCost,0,USD,false
+917891822317,2026-02-01,2026-03-01,AWS Key Management Service,Usage,UnblendedCost,0,USD,false
+917891822317,2026-02-01,2026-03-01,AWS Secrets Manager,Usage,UnblendedCost,1.2000850096,USD,false
+917891822317,2026-02-01,2026-03-01,Amazon CloudFront,Usage,UnblendedCost,0,USD,false
+917891822317,2026-02-01,2026-03-01,Amazon EC2 Container Registry (ECR),Usage,UnblendedCost,0.1989438847,USD,false
+917891822317,2026-02-01,2026-03-01,EC2 - Other,Usage,UnblendedCost,34.0113973194,USD,false
+917891822317,2026-02-01,2026-03-01,Amazon Elastic Compute Cloud - Compute,Usage,UnblendedCost,551.79264,USD,false
+917891822317,2026-02-01,2026-03-01,Amazon Elastic Container Service,Usage,UnblendedCost,114.4654274678,USD,false
+917891822317,2026-02-01,2026-03-01,Amazon Elastic Load Balancing,Usage,UnblendedCost,30.2516009454,USD,false
+917891822317,2026-02-01,2026-03-01,Amazon Relational Database Service,Usage,UnblendedCost,196.2999999744,USD,false
+917891822317,2026-02-01,2026-03-01,Amazon Route 53,Usage,UnblendedCost,1.5117324,USD,false
+917891822317,2026-02-01,2026-03-01,Amazon Simple Notification Service,Usage,UnblendedCost,0,USD,false
+917891822317,2026-02-01,2026-03-01,Amazon Simple Storage Service,Usage,UnblendedCost,0.0289405595,USD,false
+917891822317,2026-02-01,2026-03-01,Amazon Virtual Private Cloud,Usage,UnblendedCost,36.9800931,USD,false
+917891822317,2026-02-01,2026-03-01,AmazonCloudWatch,Usage,UnblendedCost,0,USD,false
+917891822317,2026-02-01,2026-03-01,Tax,Tax,UnblendedCost,96.7,USD,false
+917891822317,2026-03-01,2026-04-01,AWS CloudTrail,Usage,UnblendedCost,0,USD,false
+917891822317,2026-03-01,2026-04-01,AWS Cost Explorer,Usage,UnblendedCost,0.06,USD,false
+917891822317,2026-03-01,2026-04-01,AWS Glue,Usage,UnblendedCost,0,USD,false
+917891822317,2026-03-01,2026-04-01,AWS Key Management Service,Usage,UnblendedCost,0,USD,false
+917891822317,2026-03-01,2026-04-01,AWS Secrets Manager,Usage,UnblendedCost,0.8828816624,USD,false
+917891822317,2026-03-01,2026-04-01,Amazon CloudFront,Usage,UnblendedCost,3.46E-8,USD,false
+917891822317,2026-03-01,2026-04-01,Amazon EC2 Container Registry (ECR),Usage,UnblendedCost,0.2028192712,USD,false
+917891822317,2026-03-01,2026-04-01,EC2 - Other,Usage,UnblendedCost,9.2947648508,USD,false
+917891822317,2026-03-01,2026-04-01,Amazon Elastic Compute Cloud - Compute,Usage,UnblendedCost,94.0855266784,USD,false
+917891822317,2026-03-01,2026-04-01,Amazon Elastic Container Service,Usage,UnblendedCost,107.2916062265,USD,false
+917891822317,2026-03-01,2026-04-01,Amazon Elastic Load Balancing,Usage,UnblendedCost,32.8170211619,USD,false
+917891822317,2026-03-01,2026-04-01,Amazon Relational Database Service,Usage,UnblendedCost,212.3829022139,USD,false
+917891822317,2026-03-01,2026-04-01,Amazon Route 53,Usage,UnblendedCost,1.5145888,USD,false
+917891822317,2026-03-01,2026-04-01,Amazon Simple Notification Service,Usage,UnblendedCost,0,USD,false
+917891822317,2026-03-01,2026-04-01,Amazon Simple Storage Service,Usage,UnblendedCost,0.0882471666,USD,false
+917891822317,2026-03-01,2026-04-01,Amazon Virtual Private Cloud,Usage,UnblendedCost,34.334109795,USD,false
+917891822317,2026-03-01,2026-04-01,AmazonCloudWatch,Usage,UnblendedCost,0,USD,false
+917891822317,2026-03-01,2026-04-01,Tax,Tax,UnblendedCost,49.32,USD,false
+917891822317,2026-04-01,2026-05-01,AWS CloudTrail,Usage,UnblendedCost,0,USD,false
+917891822317,2026-04-01,2026-05-01,AWS Glue,Usage,UnblendedCost,0,USD,false
+917891822317,2026-04-01,2026-05-01,AWS Key Management Service,Usage,UnblendedCost,0,USD,false
+917891822317,2026-04-01,2026-05-01,AWS Secrets Manager,Usage,UnblendedCost,0.400015032,USD,false
+917891822317,2026-04-01,2026-05-01,Amazon CloudFront,Usage,UnblendedCost,0,USD,false
+917891822317,2026-04-01,2026-05-01,Amazon EC2 Container Registry (ECR),Usage,UnblendedCost,0.093475728,USD,false
+917891822317,2026-04-01,2026-05-01,EC2 - Other,Usage,UnblendedCost,4.79999988,USD,false
+917891822317,2026-04-01,2026-05-01,Amazon Elastic Container Service,Usage,UnblendedCost,20.4416628232,USD,false
+917891822317,2026-04-01,2026-05-01,Amazon Elastic Load Balancing,Usage,UnblendedCost,16.2086444573,USD,false
+917891822317,2026-04-01,2026-05-01,Amazon Relational Database Service,Usage,UnblendedCost,63.6107806567,USD,false
+917891822317,2026-04-01,2026-05-01,Amazon Route 53,Usage,UnblendedCost,1.5123996,USD,false
+917891822317,2026-04-01,2026-05-01,Amazon Simple Notification Service,Usage,UnblendedCost,0,USD,false
+917891822317,2026-04-01,2026-05-01,Amazon Simple Storage Service,Usage,UnblendedCost,0.0770082978,USD,false
+917891822317,2026-04-01,2026-05-01,Amazon Virtual Private Cloud,Usage,UnblendedCost,14.40740281,USD,false
+917891822317,2026-04-01,2026-05-01,AmazonCloudWatch,Usage,UnblendedCost,0,USD,false
+917891822317,2026-04-01,2026-05-01,Tax,Tax,UnblendedCost,12.15,USD,false
+917891822317,2026-05-01,2026-06-01,AWS CloudTrail,Usage,UnblendedCost,0,USD,false
+917891822317,2026-05-01,2026-06-01,AWS Glue,Usage,UnblendedCost,0,USD,false
+917891822317,2026-05-01,2026-06-01,AWS Key Management Service,Usage,UnblendedCost,0,USD,false
+917891822317,2026-05-01,2026-06-01,AWS Secrets Manager,Usage,UnblendedCost,0.4000199936,USD,false
+917891822317,2026-05-01,2026-06-01,Amazon CloudFront,Usage,UnblendedCost,0,USD,false
+917891822317,2026-05-01,2026-06-01,Amazon EC2 Container Registry (ECR),Usage,UnblendedCost,0.0934757136,USD,false
+917891822317,2026-05-01,2026-06-01,EC2 - Other,Usage,UnblendedCost,4.800000072,USD,false
+917891822317,2026-05-01,2026-06-01,Amazon Elastic Container Service,Usage,UnblendedCost,21.1232967978,USD,false
+917891822317,2026-05-01,2026-06-01,Amazon Elastic Load Balancing,Usage,UnblendedCost,16.7487261648,USD,false
+917891822317,2026-05-01,2026-06-01,Amazon Relational Database Service,Usage,UnblendedCost,65.5040000352,USD,false
+917891822317,2026-05-01,2026-06-01,Amazon Route 53,Usage,UnblendedCost,1.5151032,USD,false
+917891822317,2026-05-01,2026-06-01,Amazon Simple Notification Service,Usage,UnblendedCost,0,USD,false
+917891822317,2026-05-01,2026-06-01,Amazon Simple Storage Service,Usage,UnblendedCost,0.0789996628,USD,false
+917891822317,2026-05-01,2026-06-01,Amazon Virtual Private Cloud,Usage,UnblendedCost,14.89590141,USD,false
+917891822317,2026-05-01,2026-06-01,AmazonCloudWatch,Usage,UnblendedCost,0,USD,false
+917891822317,2026-05-01,2026-06-01,Tax,Tax,UnblendedCost,12.52,USD,false
+917891822317,2026-06-01,2026-07-01,AWS CloudTrail,Usage,UnblendedCost,0,USD,false
+917891822317,2026-06-01,2026-07-01,AWS Glue,Usage,UnblendedCost,0,USD,false
+917891822317,2026-06-01,2026-07-01,AWS Key Management Service,Usage,UnblendedCost,0,USD,false
+917891822317,2026-06-01,2026-07-01,AWS Secrets Manager,Usage,UnblendedCost,0.400010032,USD,false
+917891822317,2026-06-01,2026-07-01,Amazon CloudFront,Usage,UnblendedCost,0,USD,false
+917891822317,2026-06-01,2026-07-01,Amazon EC2 Container Registry (ECR),Usage,UnblendedCost,0.093475728,USD,false
+917891822317,2026-06-01,2026-07-01,EC2 - Other,Usage,UnblendedCost,4.79999988,USD,false
+917891822317,2026-06-01,2026-07-01,Amazon Elastic Container Service,Usage,UnblendedCost,20.4413468124,USD,false
+917891822317,2026-06-01,2026-07-01,Amazon Elastic Load Balancing,Usage,UnblendedCost,16.2239628232,USD,false
+917891822317,2026-06-01,2026-07-01,Amazon Relational Database Service,Usage,UnblendedCost,63.560000016,USD,false
+917891822317,2026-06-01,2026-07-01,Amazon Route 53,Usage,UnblendedCost,1.513262,USD,false
+917891822317,2026-06-01,2026-07-01,Amazon Simple Storage Service,Usage,UnblendedCost,0.0775941968,USD,false
+917891822317,2026-06-01,2026-07-01,Amazon Virtual Private Cloud,Usage,UnblendedCost,14.411893065,USD,false
+917891822317,2026-06-01,2026-07-01,AmazonCloudWatch,Usage,UnblendedCost,0,USD,false
+917891822317,2026-06-01,2026-07-01,Tax,Tax,UnblendedCost,12.15,USD,false
+917891822317,2026-07-01,2026-08-01,AWS CloudTrail,Usage,UnblendedCost,0,USD,false
+917891822317,2026-07-01,2026-08-01,AWS Cost Explorer,Usage,UnblendedCost,0.01,USD,false
+917891822317,2026-07-01,2026-08-01,AWS Glue,Usage,UnblendedCost,0,USD,false
+917891822317,2026-07-01,2026-08-01,AWS Key Management Service,Usage,UnblendedCost,0,USD,false
+917891822317,2026-07-01,2026-08-01,AWS Secrets Manager,Usage,UnblendedCost,0.4000099936,USD,false
+917891822317,2026-07-01,2026-08-01,Amazon CloudFront,Usage,UnblendedCost,0,USD,false
+917891822317,2026-07-01,2026-08-01,Amazon EC2 Container Registry (ECR),Usage,UnblendedCost,0.0934757136,USD,false
+917891822317,2026-07-01,2026-08-01,EC2 - Other,Usage,UnblendedCost,4.800000072,USD,false
+917891822317,2026-07-01,2026-08-01,Amazon Elastic Container Service,Usage,UnblendedCost,21.1225929581,USD,false
+917891822317,2026-07-01,2026-08-01,Amazon Elastic Load Balancing,Usage,UnblendedCost,16.7545752537,USD,false
+917891822317,2026-07-01,2026-08-01,Amazon Relational Database Service,Usage,UnblendedCost,65.5040000352,USD,false
+917891822317,2026-07-01,2026-08-01,Amazon Route 53,Usage,UnblendedCost,1.5131384,USD,false
+917891822317,2026-07-01,2026-08-01,Amazon Simple Storage Service,Usage,UnblendedCost,0.0817191607,USD,false
+917891822317,2026-07-01,2026-08-01,Amazon Virtual Private Cloud,Usage,UnblendedCost,14.88885972,USD,false
+917891822317,2026-07-01,2026-08-01,AmazonCloudWatch,Usage,UnblendedCost,0,USD,false
+917891822317,2026-07-01,2026-08-01,Tax,Tax,UnblendedCost,12.52,USD,false
+917891822317,2026-08-01,2026-09-01,AWS CloudTrail,Usage,UnblendedCost,0,USD,false
+917891822317,2026-08-01,2026-09-01,AWS Glue,Usage,UnblendedCost,0,USD,false
+917891822317,2026-08-01,2026-09-01,AWS Key Management Service,Usage,UnblendedCost,0,USD,false
+917891822317,2026-08-01,2026-09-01,AWS Secrets Manager,Usage,UnblendedCost,0.4000199936,USD,false
+917891822317,2026-08-01,2026-09-01,Amazon CloudFront,Usage,UnblendedCost,0,USD,false
+917891822317,2026-08-01,2026-09-01,Amazon EC2 Container Registry (ECR),Usage,UnblendedCost,0.0934757136,USD,false
+917891822317,2026-08-01,2026-09-01,EC2 - Other,Usage,UnblendedCost,4.800000072,USD,false
+917891822317,2026-08-01,2026-09-01,Amazon Elastic Container Service,Usage,UnblendedCost,21.1230609642,USD,false
+917891822317,2026-08-01,2026-09-01,Amazon Elastic Load Balancing,Usage,UnblendedCost,16.7538824001,USD,false
+917891822317,2026-08-01,2026-09-01,Amazon Relational Database Service,Usage,UnblendedCost,65.5040000352,USD,false
+917891822317,2026-08-01,2026-09-01,Amazon Route 53,Usage,UnblendedCost,1.5137776,USD,false
+917891822317,2026-08-01,2026-09-01,Amazon Simple Storage Service,Usage,UnblendedCost,0.081559702,USD,false
+917891822317,2026-08-01,2026-09-01,Amazon Virtual Private Cloud,Usage,UnblendedCost,14.890365285,USD,false
+917891822317,2026-08-01,2026-09-01,AmazonCloudWatch,Usage,UnblendedCost,0,USD,false
+917891822317,2026-08-01,2026-09-01,Tax,Tax,UnblendedCost,12.52,USD,false
+917891822317,2026-09-01,2026-10-01,AWS Certificate Manager,Usage,UnblendedCost,0,USD,false
+917891822317,2026-09-01,2026-10-01,AWS CloudTrail,Usage,UnblendedCost,0,USD,false
+917891822317,2026-09-01,2026-10-01,AWS Glue,Usage,UnblendedCost,0,USD,false
+917891822317,2026-09-01,2026-10-01,AWS Key Management Service,Usage,UnblendedCost,0,USD,false
+917891822317,2026-09-01,2026-10-01,AWS Secrets Manager,Usage,UnblendedCost,0.400020032,USD,false
+917891822317,2026-09-01,2026-10-01,Amazon CloudFront,Usage,UnblendedCost,0,USD,false
+917891822317,2026-09-01,2026-10-01,Amazon EC2 Container Registry (ECR),Usage,UnblendedCost,0.093475728,USD,false
+917891822317,2026-09-01,2026-10-01,EC2 - Other,Usage,UnblendedCost,4.79999988,USD,false
+917891822317,2026-09-01,2026-10-01,Amazon Elastic Container Service,Usage,UnblendedCost,20.4417972662,USD,false
+917891822317,2026-09-01,2026-10-01,Amazon Elastic Load Balancing,Usage,UnblendedCost,16.2093488244,USD,false
+917891822317,2026-09-01,2026-10-01,Amazon Relational Database Service,Usage,UnblendedCost,63.560000016,USD,false
+917891822317,2026-09-01,2026-10-01,Amazon Route 53,Usage,UnblendedCost,1.5163448,USD,false
+917891822317,2026-09-01,2026-10-01,Amazon Simple Storage Service,Usage,UnblendedCost,0.0811894269,USD,false
+917891822317,2026-09-01,2026-10-01,Amazon Virtual Private Cloud,Usage,UnblendedCost,14.409020855,USD,false
+917891822317,2026-09-01,2026-10-01,AmazonCloudWatch,Usage,UnblendedCost,0,USD,false
+917891822317,2026-09-01,2026-10-01,Tax,Tax,UnblendedCost,12.15,USD,false
+917891822317,2026-10-01,2026-10-09,AWS CloudTrail,Usage,UnblendedCost,0,USD,true
+917891822317,2026-10-01,2026-10-09,AWS Glue,Usage,UnblendedCost,0,USD,true
+917891822317,2026-10-01,2026-10-09,AWS Key Management Service,Usage,UnblendedCost,0,USD,true
+917891822317,2026-10-01,2026-10-09,AWS Secrets Manager,Usage,UnblendedCost,0.0795698912,USD,true
+917891822317,2026-10-01,2026-10-09,Amazon CloudFront,Usage,UnblendedCost,0,USD,true
+917891822317,2026-10-01,2026-10-09,Amazon EC2 Container Registry (ECR),Usage,UnblendedCost,0.0185946312,USD,true
+917891822317,2026-10-01,2026-10-09,EC2 - Other,Usage,UnblendedCost,0.941935498,USD,true
+917891822317,2026-10-01,2026-10-09,Amazon Elastic Container Service,Usage,UnblendedCost,4.2021774916,USD,true
+917891822317,2026-10-01,2026-10-09,Amazon Elastic Load Balancing,Usage,UnblendedCost,3.3309473483,USD,true
+917891822317,2026-10-01,2026-10-09,Amazon Relational Database Service,Usage,UnblendedCost,12.945844093,USD,true
+917891822317,2026-10-01,2026-10-09,Amazon Route 53,Usage,UnblendedCost,1.503364,USD,true
+917891822317,2026-10-01,2026-10-09,Amazon Simple Storage Service,Usage,UnblendedCost,0.0163231318,USD,true
+917891822317,2026-10-01,2026-10-09,Amazon Virtual Private Cloud,Usage,UnblendedCost,2.96424723,USD,true
+917891822317,2026-10-01,2026-10-09,AmazonCloudWatch,Usage,UnblendedCost,0,USD,true
+917891822317,2026-10-01,2026-10-09,Tax,Tax,UnblendedCost,2.59,USD,true

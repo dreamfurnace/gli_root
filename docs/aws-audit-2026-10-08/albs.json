@@ -1,0 +1,30 @@
+{
+  "queried_at_utc": "2026-10-07T15:14:54.651777+00:00",
+  "command": [
+    "aws",
+    "elbv2",
+    "describe-load-balancers",
+    "--query",
+    "LoadBalancers[].{Name:LoadBalancerName,Arn:LoadBalancerArn,DNS:DNSName,State:State.Code,Type:Type}",
+    "--profile",
+    "gli-secure",
+    "--output",
+    "json",
+    "--cli-connect-timeout",
+    "5",
+    "--cli-read-timeout",
+    "30",
+    "--region",
+    "ap-northeast-2"
+  ],
+  "exit_code": 0,
+  "data": [
+    {
+      "Name": "gli-staging-alb",
+      "Arn": "arn:aws:elasticloadbalancing:ap-northeast-2:917891822317:loadbalancer/app/gli-staging-alb/4b919751696a2d9d",
+      "DNS": "gli-staging-alb-461879350.ap-northeast-2.elb.amazonaws.com",
+      "State": "active",
+      "Type": "application"
+    }
+  ]
+}

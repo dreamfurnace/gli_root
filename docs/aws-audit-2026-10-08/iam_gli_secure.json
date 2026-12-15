@@ -1,0 +1,40 @@
+{
+  "queried_at_utc": "2026-10-07T15:14:04.894531+00:00",
+  "command": [
+    "aws",
+    "iam",
+    "get-user",
+    "--user-name",
+    "gli-secure",
+    "--profile",
+    "gli-secure",
+    "--output",
+    "json",
+    "--cli-connect-timeout",
+    "5",
+    "--cli-read-timeout",
+    "30",
+    "--region",
+    "ap-northeast-2"
+  ],
+  "exit_code": 0,
+  "data": {
+    "User": {
+      "Path": "/",
+      "UserName": "gli-secure",
+      "UserId": "AIDA5LNU5WLW5UWUMXANG",
+      "Arn": "arn:aws:iam::917891822317:user/gli-secure",
+      "CreateDate": "2026-03-05T18:56:56+00:00",
+      "Tags": [
+        {
+          "Key": "Purpose",
+          "Value": "SecureAccess"
+        },
+        {
+          "Key": "CreatedDate",
+          "Value": "2026-03-06"
+        }
+      ]
+    }
+  }
+}

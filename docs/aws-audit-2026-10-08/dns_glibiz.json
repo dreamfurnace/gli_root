@@ -1,0 +1,159 @@
+{
+  "queried_at_utc": "2026-10-07T15:15:52.375548+00:00",
+  "command": [
+    "aws",
+    "route53",
+    "list-resource-record-sets",
+    "--hosted-zone-id",
+    "Z0419507IHNIDPFGXUPL",
+    "--query",
+    "ResourceRecordSets[?Type==`A` || Type==`AAAA` || Type==`CNAME`].{Name:Name,Type:Type,Alias:AliasTarget.DNSName,Values:ResourceRecords[].Value}",
+    "--profile",
+    "gli-secure",
+    "--region",
+    "ap-northeast-2",
+    "--output",
+    "json",
+    "--cli-connect-timeout",
+    "5",
+    "--cli-read-timeout",
+    "15"
+  ],
+  "exit_code": 0,
+  "data": [
+    {
+      "Name": "glibiz.com.",
+      "Type": "A",
+      "Alias": "d31cze49ndidb5.cloudfront.net.",
+      "Values": null
+    },
+    {
+      "Name": "_d6b06696becc7e6ff3761dcf8da5afa1.glibiz.com.",
+      "Type": "CNAME",
+      "Alias": null,
+      "Values": [
+        "_912f64cfc8c3402a5a853b8a4ddf57de.xlfgrmvvlj.acm-validations.aws."
+      ]
+    },
+    {
+      "Name": "gatdo2bxmloyv73yzwnblkaj4w2x7pnr._domainkey.glibiz.com.",
+      "Type": "CNAME",
+      "Alias": null,
+      "Values": [
+        "gatdo2bxmloyv73yzwnblkaj4w2x7pnr.dkim.amazonses.com"
+      ]
+    },
+    {
+      "Name": "js7iw3f7zrml7uz5tzuhxiucbgtcvzjl._domainkey.glibiz.com.",
+      "Type": "CNAME",
+      "Alias": null,
+      "Values": [
+        "js7iw3f7zrml7uz5tzuhxiucbgtcvzjl.dkim.amazonses.com"
+      ]
+    },
+    {
+      "Name": "jyo7w65zrazbn3zk7rgmsbkwxo2j63xz._domainkey.glibiz.com.",
+      "Type": "CNAME",
+      "Alias": null,
+      "Values": [
+        "jyo7w65zrazbn3zk7rgmsbkwxo2j63xz.dkim.amazonses.com"
+      ]
+    },
+    {
+      "Name": "admin.glibiz.com.",
+      "Type": "A",
+      "Alias": "dlpg7ekfx6ygm.cloudfront.net.",
+      "Values": null
+    },
+    {
+      "Name": "api.glibiz.com.",
+      "Type": "A",
+      "Alias": "gli-production-alb-1195676678.ap-northeast-2.elb.amazonaws.com.",
+      "Values": null
+    },
+    {
+      "Name": "stg-admin.glibiz.com.",
+      "Type": "A",
+      "Alias": "d3aube30ngvtmc.cloudfront.net.",
+      "Values": null
+    },
+    {
+      "Name": "stg-api.glibiz.com.",
+      "Type": "A",
+      "Alias": "gli-staging-alb-461879350.ap-northeast-2.elb.amazonaws.com.",
+      "Values": null
+    },
+    {
+      "Name": "stg-ws.glibiz.com.",
+      "Type": "A",
+      "Alias": "gli-staging-alb-461879350.ap-northeast-2.elb.amazonaws.com.",
+      "Values": null
+    },
+    {
+      "Name": "stg.glibiz.com.",
+      "Type": "A",
+      "Alias": "dzoq5270b79br.cloudfront.net.",
+      "Values": null
+    },
+    {
+      "Name": "w.glibiz.com.",
+      "Type": "A",
+      "Alias": null,
+      "Values": [
+        "132.145.87.189"
+      ]
+    },
+    {
+      "Name": "contact.w.glibiz.com.",
+      "Type": "A",
+      "Alias": null,
+      "Values": [
+        "132.145.87.189"
+      ]
+    },
+    {
+      "Name": "desk.w.glibiz.com.",
+      "Type": "A",
+      "Alias": null,
+      "Values": [
+        "132.145.87.189"
+      ]
+    },
+    {
+      "Name": "infra.w.glibiz.com.",
+      "Type": "A",
+      "Alias": null,
+      "Values": [
+        "132.145.87.189"
+      ]
+    },
+    {
+      "Name": "mail.w.glibiz.com.",
+      "Type": "A",
+      "Alias": null,
+      "Values": [
+        "132.145.87.189"
+      ]
+    },
+    {
+      "Name": "setting.w.glibiz.com.",
+      "Type": "A",
+      "Alias": null,
+      "Values": [
+        "132.145.87.189"
+      ]
+    },
+    {
+      "Name": "ws.glibiz.com.",
+      "Type": "A",
+      "Alias": "gli-production-alb-1195676678.ap-northeast-2.elb.amazonaws.com.",
+      "Values": null
+    },
+    {
+      "Name": "www.glibiz.com.",
+      "Type": "A",
+      "Alias": "d31cze49ndidb5.cloudfront.net.",
+      "Values": null
+    }
+  ]
+}

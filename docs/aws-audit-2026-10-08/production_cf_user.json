@@ -1,0 +1,24 @@
+{
+  "queried_at_utc": "2026-10-07T15:14:55.409645+00:00",
+  "command": [
+    "aws",
+    "cloudfront",
+    "get-distribution",
+    "--id",
+    "EUY0BEWJK212R",
+    "--query",
+    "Distribution.{Id:Id,Arn:ARN,Status:Status}",
+    "--profile",
+    "gli-secure",
+    "--output",
+    "json",
+    "--cli-connect-timeout",
+    "5",
+    "--cli-read-timeout",
+    "30",
+    "--region",
+    "ap-northeast-2"
+  ],
+  "exit_code": 254,
+  "error": "An error occurred (NoSuchDistribution) when calling the GetDistribution operation (reached max retries: 0): The specified distribution does not exist."
+}

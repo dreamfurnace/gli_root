@@ -1,0 +1,228 @@
+{
+  "queried_at_utc": "2026-10-07T15:14:55.535694+00:00",
+  "command": [
+    "aws",
+    "ce",
+    "get-cost-and-usage",
+    "--region",
+    "us-east-1",
+    "--time-period",
+    "Start=2025-09-01,End=2026-10-09",
+    "--granularity",
+    "MONTHLY",
+    "--metrics",
+    "UnblendedCost",
+    "--filter",
+    "{\"Dimensions\": {\"Key\": \"LINKED_ACCOUNT\", \"Values\": [\"917891822317\"]}}",
+    "--profile",
+    "gli-secure",
+    "--output",
+    "json",
+    "--cli-connect-timeout",
+    "5",
+    "--cli-read-timeout",
+    "30"
+  ],
+  "exit_code": 0,
+  "data": {
+    "ResultsByTime": [
+      {
+        "TimePeriod": {
+          "Start": "2025-09-01",
+          "End": "2025-10-01"
+        },
+        "Total": {
+          "UnblendedCost": {
+            "Amount": "0",
+            "Unit": "USD"
+          }
+        },
+        "Groups": [],
+        "Estimated": false
+      },
+      {
+        "TimePeriod": {
+          "Start": "2025-10-01",
+          "End": "2025-11-01"
+        },
+        "Total": {
+          "UnblendedCost": {
+            "Amount": "302.8947550286",
+            "Unit": "USD"
+          }
+        },
+        "Groups": [],
+        "Estimated": false
+      },
+      {
+        "TimePeriod": {
+          "Start": "2025-11-01",
+          "End": "2025-12-01"
+        },
+        "Total": {
+          "UnblendedCost": {
+            "Amount": "1146.4391809161",
+            "Unit": "USD"
+          }
+        },
+        "Groups": [],
+        "Estimated": false
+      },
+      {
+        "TimePeriod": {
+          "Start": "2025-12-01",
+          "End": "2026-01-01"
+        },
+        "Total": {
+          "UnblendedCost": {
+            "Amount": "1433.7800934681",
+            "Unit": "USD"
+          }
+        },
+        "Groups": [],
+        "Estimated": false
+      },
+      {
+        "TimePeriod": {
+          "Start": "2026-01-01",
+          "End": "2026-02-01"
+        },
+        "Total": {
+          "UnblendedCost": {
+            "Amount": "1192.2994052171",
+            "Unit": "USD"
+          }
+        },
+        "Groups": [],
+        "Estimated": false
+      },
+      {
+        "TimePeriod": {
+          "Start": "2026-02-01",
+          "End": "2026-03-01"
+        },
+        "Total": {
+          "UnblendedCost": {
+            "Amount": "1063.4408606608",
+            "Unit": "USD"
+          }
+        },
+        "Groups": [],
+        "Estimated": false
+      },
+      {
+        "TimePeriod": {
+          "Start": "2026-03-01",
+          "End": "2026-04-01"
+        },
+        "Total": {
+          "UnblendedCost": {
+            "Amount": "542.2744678613",
+            "Unit": "USD"
+          }
+        },
+        "Groups": [],
+        "Estimated": false
+      },
+      {
+        "TimePeriod": {
+          "Start": "2026-04-01",
+          "End": "2026-05-01"
+        },
+        "Total": {
+          "UnblendedCost": {
+            "Amount": "133.701389285",
+            "Unit": "USD"
+          }
+        },
+        "Groups": [],
+        "Estimated": false
+      },
+      {
+        "TimePeriod": {
+          "Start": "2026-05-01",
+          "End": "2026-06-01"
+        },
+        "Total": {
+          "UnblendedCost": {
+            "Amount": "137.6795230498",
+            "Unit": "USD"
+          }
+        },
+        "Groups": [],
+        "Estimated": false
+      },
+      {
+        "TimePeriod": {
+          "Start": "2026-06-01",
+          "End": "2026-07-01"
+        },
+        "Total": {
+          "UnblendedCost": {
+            "Amount": "133.6715445534",
+            "Unit": "USD"
+          }
+        },
+        "Groups": [],
+        "Estimated": false
+      },
+      {
+        "TimePeriod": {
+          "Start": "2026-07-01",
+          "End": "2026-08-01"
+        },
+        "Total": {
+          "UnblendedCost": {
+            "Amount": "137.6883713069",
+            "Unit": "USD"
+          }
+        },
+        "Groups": [],
+        "Estimated": false
+      },
+      {
+        "TimePeriod": {
+          "Start": "2026-08-01",
+          "End": "2026-09-01"
+        },
+        "Total": {
+          "UnblendedCost": {
+            "Amount": "137.6801417657",
+            "Unit": "USD"
+          }
+        },
+        "Groups": [],
+        "Estimated": false
+      },
+      {
+        "TimePeriod": {
+          "Start": "2026-09-01",
+          "End": "2026-10-01"
+        },
+        "Total": {
+          "UnblendedCost": {
+            "Amount": "133.6611968285",
+            "Unit": "USD"
+          }
+        },
+        "Groups": [],
+        "Estimated": false
+      },
+      {
+        "TimePeriod": {
+          "Start": "2026-10-01",
+          "End": "2026-10-09"
+        },
+        "Total": {
+          "UnblendedCost": {
+            "Amount": "28.5930033151",
+            "Unit": "USD"
+          }
+        },
+        "Groups": [],
+        "Estimated": true
+      }
+    ],
+    "DimensionValueAttributes": []
+  }
+}

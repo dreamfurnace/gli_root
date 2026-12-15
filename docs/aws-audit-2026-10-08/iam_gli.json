@@ -1,0 +1,22 @@
+{
+  "queried_at_utc": "2026-10-07T15:14:04.858980+00:00",
+  "command": [
+    "aws",
+    "iam",
+    "get-user",
+    "--user-name",
+    "gli",
+    "--profile",
+    "gli-secure",
+    "--output",
+    "json",
+    "--cli-connect-timeout",
+    "5",
+    "--cli-read-timeout",
+    "30",
+    "--region",
+    "ap-northeast-2"
+  ],
+  "exit_code": 254,
+  "error": "An error occurred (NoSuchEntity) when calling the GetUser operation (reached max retries: 0): The user with name gli cannot be found."
+}

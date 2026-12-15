@@ -1,0 +1,14 @@
+{
+  "queried_at_utc": "2026-10-07T15:15:13.407363+00:00",
+  "secret_id": "gli/db/staging",
+  "exit_code": 0,
+  "sensitive_fields_saved": false,
+  "arn": "arn:aws:secretsmanager:ap-northeast-2:917891822317:secret:gli/db/staging-jnPMCP",
+  "fields": {
+    "host": "gli-db-staging.cp4ems4wqez2.ap-northeast-2.rds.amazonaws.com",
+    "port": 5432,
+    "dbname": "gli",
+    "username": "glidbadmin",
+    "engine": "postgres"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "queried_at_utc": "2026-10-07T15:14:54.626080+00:00",
+  "command": [
+    "aws",
+    "ecs",
+    "list-services",
+    "--cluster",
+    "staging-gli-cluster",
+    "--profile",
+    "gli-secure",
+    "--output",
+    "json",
+    "--cli-connect-timeout",
+    "5",
+    "--cli-read-timeout",
+    "30",
+    "--region",
+    "ap-northeast-2"
+  ],
+  "exit_code": 0,
+  "data": {
+    "serviceArns": [
+      "arn:aws:ecs:ap-northeast-2:917891822317:service/staging-gli-cluster/staging-django-api-service"
+    ]
+  }
+}

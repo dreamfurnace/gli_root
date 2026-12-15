@@ -1,0 +1,43 @@
+{
+  "queried_at_utc": "2026-10-07T15:15:51.518976+00:00",
+  "command": [
+    "aws",
+    "s3api",
+    "list-buckets",
+    "--query",
+    "Buckets[].{Name:Name,Created:CreationDate}",
+    "--profile",
+    "gli-secure",
+    "--region",
+    "ap-northeast-2",
+    "--output",
+    "json",
+    "--cli-connect-timeout",
+    "5",
+    "--cli-read-timeout",
+    "15"
+  ],
+  "exit_code": 0,
+  "data": [
+    {
+      "Name": "gli-admin-frontend-staging",
+      "Created": "2026-04-22T17:22:40+00:00"
+    },
+    {
+      "Name": "gli-cloudtrail-logs-917891822317",
+      "Created": "2026-04-22T17:28:53+00:00"
+    },
+    {
+      "Name": "gli-platform-media-staging",
+      "Created": "2026-04-22T16:53:44+00:00"
+    },
+    {
+      "Name": "gli-user-frontend-staging",
+      "Created": "2026-04-22T17:54:13+00:00"
+    },
+    {
+      "Name": "gligateway-user-frontend",
+      "Created": "2026-04-22T15:59:05+00:00"
+    }
+  ]
+}

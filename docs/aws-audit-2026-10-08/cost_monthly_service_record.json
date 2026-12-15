@@ -1,0 +1,2817 @@
+{
+  "queried_at_utc": "2026-10-07T15:14:05.384787+00:00",
+  "command": [
+    "aws",
+    "ce",
+    "get-cost-and-usage",
+    "--region",
+    "us-east-1",
+    "--time-period",
+    "Start=2025-09-01,End=2026-10-09",
+    "--granularity",
+    "MONTHLY",
+    "--metrics",
+    "UnblendedCost",
+    "--filter",
+    "{\"Dimensions\": {\"Key\": \"LINKED_ACCOUNT\", \"Values\": [\"917891822317\"]}}",
+    "--group-by",
+    "Type=DIMENSION,Key=SERVICE",
+    "Type=DIMENSION,Key=RECORD_TYPE",
+    "--profile",
+    "gli-secure",
+    "--output",
+    "json",
+    "--cli-connect-timeout",
+    "5",
+    "--cli-read-timeout",
+    "30"
+  ],
+  "exit_code": 0,
+  "data": {
+    "GroupDefinitions": [
+      {
+        "Type": "DIMENSION",
+        "Key": "SERVICE"
+      },
+      {
+        "Type": "DIMENSION",
+        "Key": "RECORD_TYPE"
+      }
+    ],
+    "ResultsByTime": [
+      {
+        "TimePeriod": {
+          "Start": "2025-09-01",
+          "End": "2025-10-01"
+        },
+        "Total": {
+          "UnblendedCost": {
+            "Amount": "0",
+            "Unit": "USD"
+          }
+        },
+        "Groups": [],
+        "Estimated": false
+      },
+      {
+        "TimePeriod": {
+          "Start": "2025-10-01",
+          "End": "2025-11-01"
+        },
+        "Total": {},
+        "Groups": [
+          {
+            "Keys": [
+              "AWS Certificate Manager",
+              "Usage"
+            ],
+            "Metrics": {
+              "UnblendedCost": {
+                "Amount": "0",
+                "Unit": "USD"
+              }
+            }
+          },
+          {
+            "Keys": [
+              "AWS Cost Explorer",
+              "Usage"
+            ],
+            "Metrics": {
+              "UnblendedCost": {
+                "Amount": "0.02",
+                "Unit": "USD"
+              }
+            }
+          },
+          {
+            "Keys": [
+              "AWS Glue",
+              "Usage"
+            ],
+            "Metrics": {
+              "UnblendedCost": {
+                "Amount": "0",
+                "Unit": "USD"
+              }
+            }
+          },
+          {
+            "Keys": [
+              "AWS Key Management Service",
+              "Usage"
+            ],
+            "Metrics": {
+              "UnblendedCost": {
+                "Amount": "0",
+                "Unit": "USD"
+              }
+            }
+          },
+          {
+            "Keys": [
+              "AWS Secrets Manager",
+              "Usage"
+            ],
+            "Metrics": {
+              "UnblendedCost": {
+                "Amount": "0.4637508528",
+                "Unit": "USD"
+              }
+            }
+          },
+          {
+            "Keys": [
+              "Amazon CloudFront",
+              "Usage"
+            ],
+            "Metrics": {
+              "UnblendedCost": {
+                "Amount": "0",
+                "Unit": "USD"
+              }
+            }
+          },
+          {
+            "Keys": [
+              "Amazon EC2 Container Registry (ECR)",
+              "Usage"
+            ],
+            "Metrics": {
+              "UnblendedCost": {
+                "Amount": "0.120325114",
+                "Unit": "USD"
+              }
+            }
+          },
+          {
+            "Keys": [
+              "EC2 - Other",
+              "Usage"
+            ],
+            "Metrics": {
+              "UnblendedCost": {
+                "Amount": "1.4243996029",
+                "Unit": "USD"
+              }
+            }
+          },
+          {
+            "Keys": [
+              "Amazon Elastic Compute Cloud - Compute",
+              "Credit"
+            ],
+            "Metrics": {
+              "UnblendedCost": {
+                "Amount": "-238.1001834077",
+                "Unit": "USD"
+              }
+            }
+          },
+          {
+            "Keys": [
+              "Amazon Elastic Compute Cloud - Compute",
+              "Usage"
+            ],
+            "Metrics": {
+              "UnblendedCost": {
+                "Amount": "258.2636802643",
+                "Unit": "USD"
+              }
+            }
+          },
+          {
+            "Keys": [
+              "Amazon Elastic Container Service",
+              "Usage"
+            ],
+            "Metrics": {
+              "UnblendedCost": {
+                "Amount": "76.7189233217",
+                "Unit": "USD"
+              }
+            }
+          },
+          {
+            "Keys": [
+              "Amazon Elastic Load Balancing",
+              "Usage"
+            ],
+            "Metrics": {
+              "UnblendedCost": {
+                "Amount": "20.0774871381",
+                "Unit": "USD"
+              }
+            }
+          },
+          {
+            "Keys": [
+              "Amazon Location Service",
+              "Usage"
+            ],
+            "Metrics": {
+              "UnblendedCost": {
+                "Amount": "0",
+                "Unit": "USD"
+              }
+            }
+          },
+          {
+            "Keys": [
+              "Amazon Relational Database Service",
+              "Usage"
+            ],
+            "Metrics": {
+              "UnblendedCost": {
+                "Amount": "130.2413364091",
+                "Unit": "USD"
+              }
+            }
+          },
+          {
+            "Keys": [
+              "Amazon Route 53",
+              "Usage"
+            ],
+            "Metrics": {
+              "UnblendedCost": {
+                "Amount": "0.503658",
+                "Unit": "USD"
+              }
+            }
+          },
+          {
+            "Keys": [
+              "Amazon Simple Notification Service",
+              "Usage"
+            ],
+            "Metrics": {
+              "UnblendedCost": {
+                "Amount": "0",
+                "Unit": "USD"
+              }
+            }
+          },
+          {
+            "Keys": [
+              "Amazon Simple Queue Service",
+              "Usage"
+            ],
+            "Metrics": {
+              "UnblendedCost": {
+                "Amount": "0",
+                "Unit": "USD"
+              }
+            }
+          },
+          {
+            "Keys": [
+              "Amazon Simple Storage Service",
+              "Usage"
+            ],
+            "Metrics": {
+              "UnblendedCost": {
+                "Amount": "0.0183494884",
+                "Unit": "USD"
+              }
+            }
+          },
+          {
+            "Keys": [
+              "Amazon Virtual Private Cloud",
+              "Usage"
+            ],
+            "Metrics": {
+              "UnblendedCost": {
+                "Amount": "25.613028245",
+                "Unit": "USD"
+              }
+            }
+          },
+          {
+            "Keys": [
+              "AmazonCloudWatch",
+              "Usage"
+            ],
+            "Metrics": {
+              "UnblendedCost": {
+                "Amount": "0",
+                "Unit": "USD"
+              }
+            }
+          },
+          {
+            "Keys": [
+              "Tax",
+              "Tax"
+            ],
+            "Metrics": {
+              "UnblendedCost": {
+                "Amount": "27.53",
+                "Unit": "USD"
+              }
+            }
+          }
+        ],
+        "Estimated": false
+      },
+      {
+        "TimePeriod": {
+          "Start": "2025-11-01",
+          "End": "2025-12-01"
+        },
+        "Total": {},
+        "Groups": [
+          {
+            "Keys": [
+              "AWS Certificate Manager",
+              "Usage"
+            ],
+            "Metrics": {
+              "UnblendedCost": {
+                "Amount": "0",
+                "Unit": "USD"
+              }
+            }
+          },
+          {
+            "Keys": [
+              "AWS Glue",
+              "Usage"
+            ],
+            "Metrics": {
+              "UnblendedCost": {
+                "Amount": "0",
+                "Unit": "USD"
+              }
+            }
+          },
+          {
+            "Keys": [
+              "AWS Key Management Service",
+              "Usage"
+            ],
+            "Metrics": {
+              "UnblendedCost": {
+                "Amount": "0",
+                "Unit": "USD"
+              }
+            }
+          },
+          {
+            "Keys": [
+              "AWS Secrets Manager",
+              "Usage"
+            ],
+            "Metrics": {
+              "UnblendedCost": {
+                "Amount": "1.1592569922",
+                "Unit": "USD"
+              }
+            }
+          },
+          {
+            "Keys": [
+              "Amazon CloudFront",
+              "Usage"
+            ],
+            "Metrics": {
+              "UnblendedCost": {
+                "Amount": "0",
+                "Unit": "USD"
+              }
+            }
+          },
+          {
+            "Keys": [
+              "Amazon EC2 Container Registry (ECR)",
+              "Usage"
+            ],
+            "Metrics": {
+              "UnblendedCost": {
+                "Amount": "0.1881684163",
+                "Unit": "USD"
+              }
+            }
+          },
+          {
+            "Keys": [
+              "EC2 - Other",
+              "Usage"
+            ],
+            "Metrics": {
+              "UnblendedCost": {
+                "Amount": "3.3633325107",
+                "Unit": "USD"
+              }
+            }
+          },
+          {
+            "Keys": [
+              "Amazon Elastic Compute Cloud - Compute",
+              "Usage"
+            ],
+            "Metrics": {
+              "UnblendedCost": {
+                "Amount": "591.2064",
+                "Unit": "USD"
+              }
+            }
+          },
+          {
+            "Keys": [
+              "Amazon Elastic Container Service",
+              "Usage"
+            ],
+            "Metrics": {
+              "UnblendedCost": {
+                "Amount": "155.9487217106",
+                "Unit": "USD"
+              }
+            }
+          },
+          {
+            "Keys": [
+              "Amazon Elastic Load Balancing",
+              "Usage"
+            ],
+            "Metrics": {
+              "UnblendedCost": {
+                "Amount": "32.411297394",
+                "Unit": "USD"
+              }
+            }
+          },
+          {
+            "Keys": [
+              "Amazon Location Service",
+              "Usage"
+            ],
+            "Metrics": {
+              "UnblendedCost": {
+                "Amount": "0",
+                "Unit": "USD"
+              }
+            }
+          },
+          {
+            "Keys": [
+              "Amazon Relational Database Service",
+              "Usage"
+            ],
+            "Metrics": {
+              "UnblendedCost": {
+                "Amount": "209.740000032",
+                "Unit": "USD"
+              }
+            }
+          },
+          {
+            "Keys": [
+              "Amazon Route 53",
+              "Usage"
+            ],
+            "Metrics": {
+              "UnblendedCost": {
+                "Amount": "1.5092568",
+                "Unit": "USD"
+              }
+            }
+          },
+          {
+            "Keys": [
+              "Amazon Simple Notification Service",
+              "Usage"
+            ],
+            "Metrics": {
+              "UnblendedCost": {
+                "Amount": "0",
+                "Unit": "USD"
+              }
+            }
+          },
+          {
+            "Keys": [
+              "Amazon Simple Queue Service",
+              "Usage"
+            ],
+            "Metrics": {
+              "UnblendedCost": {
+                "Amount": "0",
+                "Unit": "USD"
+              }
+            }
+          },
+          {
+            "Keys": [
+              "Amazon Simple Storage Service",
+              "Usage"
+            ],
+            "Metrics": {
+              "UnblendedCost": {
+                "Amount": "0.0269740003",
+                "Unit": "USD"
+              }
+            }
+          },
+          {
+            "Keys": [
+              "Amazon Virtual Private Cloud",
+              "Usage"
+            ],
+            "Metrics": {
+              "UnblendedCost": {
+                "Amount": "46.66577306",
+                "Unit": "USD"
+              }
+            }
+          },
+          {
+            "Keys": [
+              "AmazonCloudWatch",
+              "Usage"
+            ],
+            "Metrics": {
+              "UnblendedCost": {
+                "Amount": "0",
+                "Unit": "USD"
+              }
+            }
+          },
+          {
+            "Keys": [
+              "Tax",
+              "Tax"
+            ],
+            "Metrics": {
+              "UnblendedCost": {
+                "Amount": "104.22",
+                "Unit": "USD"
+              }
+            }
+          }
+        ],
+        "Estimated": false
+      },
+      {
+        "TimePeriod": {
+          "Start": "2025-12-01",
+          "End": "2026-01-01"
+        },
+        "Total": {},
+        "Groups": [
+          {
+            "Keys": [
+              "AWS Cost Explorer",
+              "Usage"
+            ],
+            "Metrics": {
+              "UnblendedCost": {
+                "Amount": "0.01",
+                "Unit": "USD"
+              }
+            }
+          },
+          {
+            "Keys": [
+              "AWS Glue",
+              "Usage"
+            ],
+            "Metrics": {
+              "UnblendedCost": {
+                "Amount": "0",
+                "Unit": "USD"
+              }
+            }
+          },
+          {
+            "Keys": [
+              "AWS Key Management Service",
+              "Usage"
+            ],
+            "Metrics": {
+              "UnblendedCost": {
+                "Amount": "0",
+                "Unit": "USD"
+              }
+            }
+          },
+          {
+            "Keys": [
+              "AWS Secrets Manager",
+              "Usage"
+            ],
+            "Metrics": {
+              "UnblendedCost": {
+                "Amount": "1.2000899808",
+                "Unit": "USD"
+              }
+            }
+          },
+          {
+            "Keys": [
+              "Amazon CloudFront",
+              "Usage"
+            ],
+            "Metrics": {
+              "UnblendedCost": {
+                "Amount": "0.0000000034",
+                "Unit": "USD"
+              }
+            }
+          },
+          {
+            "Keys": [
+              "Amazon EC2 Container Registry (ECR)",
+              "Usage"
+            ],
+            "Metrics": {
+              "UnblendedCost": {
+                "Amount": "0.1858838624",
+                "Unit": "USD"
+              }
+            }
+          },
+          {
+            "Keys": [
+              "EC2 - Other",
+              "Usage"
+            ],
+            "Metrics": {
+              "UnblendedCost": {
+                "Amount": "14.4612003038",
+                "Unit": "USD"
+              }
+            }
+          },
+          {
+            "Keys": [
+              "Amazon Elastic Compute Cloud - Compute",
+              "Usage"
+            ],
+            "Metrics": {
+              "UnblendedCost": {
+                "Amount": "832.7898208193",
+                "Unit": "USD"
+              }
+            }
+          },
+          {
+            "Keys": [
+              "Amazon Elastic Container Service",
+              "Usage"
+            ],
+            "Metrics": {
+              "UnblendedCost": {
+                "Amount": "156.8986001162",
+                "Unit": "USD"
+              }
+            }
+          },
+          {
+            "Keys": [
+              "Amazon Elastic Load Balancing",
+              "Usage"
+            ],
+            "Metrics": {
+              "UnblendedCost": {
+                "Amount": "33.490624411",
+                "Unit": "USD"
+              }
+            }
+          },
+          {
+            "Keys": [
+              "Amazon Location Service",
+              "Usage"
+            ],
+            "Metrics": {
+              "UnblendedCost": {
+                "Amount": "0",
+                "Unit": "USD"
+              }
+            }
+          },
+          {
+            "Keys": [
+              "Amazon Relational Database Service",
+              "Usage"
+            ],
+            "Metrics": {
+              "UnblendedCost": {
+                "Amount": "216.4599999888",
+                "Unit": "USD"
+              }
+            }
+          },
+          {
+            "Keys": [
+              "Amazon Route 53",
+              "Usage"
+            ],
+            "Metrics": {
+              "UnblendedCost": {
+                "Amount": "1.5227972",
+                "Unit": "USD"
+              }
+            }
+          },
+          {
+            "Keys": [
+              "Amazon Simple Notification Service",
+              "Usage"
+            ],
+            "Metrics": {
+              "UnblendedCost": {
+                "Amount": "0",
+                "Unit": "USD"
+              }
+            }
+          },
+          {
+            "Keys": [
+              "Amazon Simple Queue Service",
+              "Usage"
+            ],
+            "Metrics": {
+              "UnblendedCost": {
+                "Amount": "0",
+                "Unit": "USD"
+              }
+            }
+          },
+          {
+            "Keys": [
+              "Amazon Simple Storage Service",
+              "Usage"
+            ],
+            "Metrics": {
+              "UnblendedCost": {
+                "Amount": "0.0327288674",
+                "Unit": "USD"
+              }
+            }
+          },
+          {
+            "Keys": [
+              "Amazon Virtual Private Cloud",
+              "Usage"
+            ],
+            "Metrics": {
+              "UnblendedCost": {
+                "Amount": "46.368347915",
+                "Unit": "USD"
+              }
+            }
+          },
+          {
+            "Keys": [
+              "AmazonCloudWatch",
+              "Usage"
+            ],
+            "Metrics": {
+              "UnblendedCost": {
+                "Amount": "0",
+                "Unit": "USD"
+              }
+            }
+          },
+          {
+            "Keys": [
+              "Tax",
+              "Tax"
+            ],
+            "Metrics": {
+              "UnblendedCost": {
+                "Amount": "130.36",
+                "Unit": "USD"
+              }
+            }
+          }
+        ],
+        "Estimated": false
+      },
+      {
+        "TimePeriod": {
+          "Start": "2026-01-01",
+          "End": "2026-02-01"
+        },
+        "Total": {},
+        "Groups": [
+          {
+            "Keys": [
+              "AWS Glue",
+              "Usage"
+            ],
+            "Metrics": {
+              "UnblendedCost": {
+                "Amount": "0",
+                "Unit": "USD"
+              }
+            }
+          },
+          {
+            "Keys": [
+              "AWS Key Management Service",
+              "Usage"
+            ],
+            "Metrics": {
+              "UnblendedCost": {
+                "Amount": "0",
+                "Unit": "USD"
+              }
+            }
+          },
+          {
+            "Keys": [
+              "AWS Secrets Manager",
+              "Usage"
+            ],
+            "Metrics": {
+              "UnblendedCost": {
+                "Amount": "1.2000749808",
+                "Unit": "USD"
+              }
+            }
+          },
+          {
+            "Keys": [
+              "Amazon CloudFront",
+              "Usage"
+            ],
+            "Metrics": {
+              "UnblendedCost": {
+                "Amount": "0.0000000281",
+                "Unit": "USD"
+              }
+            }
+          },
+          {
+            "Keys": [
+              "Amazon EC2 Container Registry (ECR)",
+              "Usage"
+            ],
+            "Metrics": {
+              "UnblendedCost": {
+                "Amount": "0.1956886593",
+                "Unit": "USD"
+              }
+            }
+          },
+          {
+            "Keys": [
+              "EC2 - Other",
+              "Usage"
+            ],
+            "Metrics": {
+              "UnblendedCost": {
+                "Amount": "34.0093613349",
+                "Unit": "USD"
+              }
+            }
+          },
+          {
+            "Keys": [
+              "Amazon Elastic Compute Cloud - Compute",
+              "Usage"
+            ],
+            "Metrics": {
+              "UnblendedCost": {
+                "Amount": "610.91328",
+                "Unit": "USD"
+              }
+            }
+          },
+          {
+            "Keys": [
+              "Amazon Elastic Container Service",
+              "Usage"
+            ],
+            "Metrics": {
+              "UnblendedCost": {
+                "Amount": "143.6387871375",
+                "Unit": "USD"
+              }
+            }
+          },
+          {
+            "Keys": [
+              "Amazon Elastic Load Balancing",
+              "Usage"
+            ],
+            "Metrics": {
+              "UnblendedCost": {
+                "Amount": "33.5012859694",
+                "Unit": "USD"
+              }
+            }
+          },
+          {
+            "Keys": [
+              "Amazon Relational Database Service",
+              "Usage"
+            ],
+            "Metrics": {
+              "UnblendedCost": {
+                "Amount": "216.4599999888",
+                "Unit": "USD"
+              }
+            }
+          },
+          {
+            "Keys": [
+              "Amazon Route 53",
+              "Usage"
+            ],
+            "Metrics": {
+              "UnblendedCost": {
+                "Amount": "1.512874",
+                "Unit": "USD"
+              }
+            }
+          },
+          {
+            "Keys": [
+              "Amazon Simple Notification Service",
+              "Usage"
+            ],
+            "Metrics": {
+              "UnblendedCost": {
+                "Amount": "0",
+                "Unit": "USD"
+              }
+            }
+          },
+          {
+            "Keys": [
+              "Amazon Simple Queue Service",
+              "Usage"
+            ],
+            "Metrics": {
+              "UnblendedCost": {
+                "Amount": "0",
+                "Unit": "USD"
+              }
+            }
+          },
+          {
+            "Keys": [
+              "Amazon Simple Storage Service",
+              "Usage"
+            ],
+            "Metrics": {
+              "UnblendedCost": {
+                "Amount": "0.0274836333",
+                "Unit": "USD"
+              }
+            }
+          },
+          {
+            "Keys": [
+              "Amazon Virtual Private Cloud",
+              "Usage"
+            ],
+            "Metrics": {
+              "UnblendedCost": {
+                "Amount": "42.440569485",
+                "Unit": "USD"
+              }
+            }
+          },
+          {
+            "Keys": [
+              "AmazonCloudWatch",
+              "Usage"
+            ],
+            "Metrics": {
+              "UnblendedCost": {
+                "Amount": "0",
+                "Unit": "USD"
+              }
+            }
+          },
+          {
+            "Keys": [
+              "Tax",
+              "Tax"
+            ],
+            "Metrics": {
+              "UnblendedCost": {
+                "Amount": "108.4",
+                "Unit": "USD"
+              }
+            }
+          }
+        ],
+        "Estimated": false
+      },
+      {
+        "TimePeriod": {
+          "Start": "2026-02-01",
+          "End": "2026-03-01"
+        },
+        "Total": {},
+        "Groups": [
+          {
+            "Keys": [
+              "AWS Glue",
+              "Usage"
+            ],
+            "Metrics": {
+              "UnblendedCost": {
+                "Amount": "0",
+                "Unit": "USD"
+              }
+            }
+          },
+          {
+            "Keys": [
+              "AWS Key Management Service",
+              "Usage"
+            ],
+            "Metrics": {
+              "UnblendedCost": {
+                "Amount": "0",
+                "Unit": "USD"
+              }
+            }
+          },
+          {
+            "Keys": [
+              "AWS Secrets Manager",
+              "Usage"
+            ],
+            "Metrics": {
+              "UnblendedCost": {
+                "Amount": "1.2000850096",
+                "Unit": "USD"
+              }
+            }
+          },
+          {
+            "Keys": [
+              "Amazon CloudFront",
+              "Usage"
+            ],
+            "Metrics": {
+              "UnblendedCost": {
+                "Amount": "0",
+                "Unit": "USD"
+              }
+            }
+          },
+          {
+            "Keys": [
+              "Amazon EC2 Container Registry (ECR)",
+              "Usage"
+            ],
+            "Metrics": {
+              "UnblendedCost": {
+                "Amount": "0.1989438847",
+                "Unit": "USD"
+              }
+            }
+          },
+          {
+            "Keys": [
+              "EC2 - Other",
+              "Usage"
+            ],
+            "Metrics": {
+              "UnblendedCost": {
+                "Amount": "34.0113973194",
+                "Unit": "USD"
+              }
+            }
+          },
+          {
+            "Keys": [
+              "Amazon Elastic Compute Cloud - Compute",
+              "Usage"
+            ],
+            "Metrics": {
+              "UnblendedCost": {
+                "Amount": "551.79264",
+                "Unit": "USD"
+              }
+            }
+          },
+          {
+            "Keys": [
+              "Amazon Elastic Container Service",
+              "Usage"
+            ],
+            "Metrics": {
+              "UnblendedCost": {
+                "Amount": "114.4654274678",
+                "Unit": "USD"
+              }
+            }
+          },
+          {
+            "Keys": [
+              "Amazon Elastic Load Balancing",
+              "Usage"
+            ],
+            "Metrics": {
+              "UnblendedCost": {
+                "Amount": "30.2516009454",
+                "Unit": "USD"
+              }
+            }
+          },
+          {
+            "Keys": [
+              "Amazon Relational Database Service",
+              "Usage"
+            ],
+            "Metrics": {
+              "UnblendedCost": {
+                "Amount": "196.2999999744",
+                "Unit": "USD"
+              }
+            }
+          },
+          {
+            "Keys": [
+              "Amazon Route 53",
+              "Usage"
+            ],
+            "Metrics": {
+              "UnblendedCost": {
+                "Amount": "1.5117324",
+                "Unit": "USD"
+              }
+            }
+          },
+          {
+            "Keys": [
+              "Amazon Simple Notification Service",
+              "Usage"
+            ],
+            "Metrics": {
+              "UnblendedCost": {
+                "Amount": "0",
+                "Unit": "USD"
+              }
+            }
+          },
+          {
+            "Keys": [
+              "Amazon Simple Storage Service",
+              "Usage"
+            ],
+            "Metrics": {
+              "UnblendedCost": {
+                "Amount": "0.0289405595",
+                "Unit": "USD"
+              }
+            }
+          },
+          {
+            "Keys": [
+              "Amazon Virtual Private Cloud",
+              "Usage"
+            ],
+            "Metrics": {
+              "UnblendedCost": {
+                "Amount": "36.9800931",
+                "Unit": "USD"
+              }
+            }
+          },
+          {
+            "Keys": [
+              "AmazonCloudWatch",
+              "Usage"
+            ],
+            "Metrics": {
+              "UnblendedCost": {
+                "Amount": "0",
+                "Unit": "USD"
+              }
+            }
+          },
+          {
+            "Keys": [
+              "Tax",
+              "Tax"
+            ],
+            "Metrics": {
+              "UnblendedCost": {
+                "Amount": "96.7",
+                "Unit": "USD"
+              }
+            }
+          }
+        ],
+        "Estimated": false
+      },
+      {
+        "TimePeriod": {
+          "Start": "2026-03-01",
+          "End": "2026-04-01"
+        },
+        "Total": {},
+        "Groups": [
+          {
+            "Keys": [
+              "AWS CloudTrail",
+              "Usage"
+            ],
+            "Metrics": {
+              "UnblendedCost": {
+                "Amount": "0",
+                "Unit": "USD"
+              }
+            }
+          },
+          {
+            "Keys": [
+              "AWS Cost Explorer",
+              "Usage"
+            ],
+            "Metrics": {
+              "UnblendedCost": {
+                "Amount": "0.06",
+                "Unit": "USD"
+              }
+            }
+          },
+          {
+            "Keys": [
+              "AWS Glue",
+              "Usage"
+            ],
+            "Metrics": {
+              "UnblendedCost": {
+                "Amount": "0",
+                "Unit": "USD"
+              }
+            }
+          },
+          {
+            "Keys": [
+              "AWS Key Management Service",
+              "Usage"
+            ],
+            "Metrics": {
+              "UnblendedCost": {
+                "Amount": "0",
+                "Unit": "USD"
+              }
+            }
+          },
+          {
+            "Keys": [
+              "AWS Secrets Manager",
+              "Usage"
+            ],
+            "Metrics": {
+              "UnblendedCost": {
+                "Amount": "0.8828816624",
+                "Unit": "USD"
+              }
+            }
+          },
+          {
+            "Keys": [
+              "Amazon CloudFront",
+              "Usage"
+            ],
+            "Metrics": {
+              "UnblendedCost": {
+                "Amount": "0.0000000346",
+                "Unit": "USD"
+              }
+            }
+          },
+          {
+            "Keys": [
+              "Amazon EC2 Container Registry (ECR)",
+              "Usage"
+            ],
+            "Metrics": {
+              "UnblendedCost": {
+                "Amount": "0.2028192712",
+                "Unit": "USD"
+              }
+            }
+          },
+          {
+            "Keys": [
+              "EC2 - Other",
+              "Usage"
+            ],
+            "Metrics": {
+              "UnblendedCost": {
+                "Amount": "9.2947648508",
+                "Unit": "USD"
+              }
+            }
+          },
+          {
+            "Keys": [
+              "Amazon Elastic Compute Cloud - Compute",
+              "Usage"
+            ],
+            "Metrics": {
+              "UnblendedCost": {
+                "Amount": "94.0855266784",
+                "Unit": "USD"
+              }
+            }
+          },
+          {
+            "Keys": [
+              "Amazon Elastic Container Service",
+              "Usage"
+            ],
+            "Metrics": {
+              "UnblendedCost": {
+                "Amount": "107.2916062265",
+                "Unit": "USD"
+              }
+            }
+          },
+          {
+            "Keys": [
+              "Amazon Elastic Load Balancing",
+              "Usage"
+            ],
+            "Metrics": {
+              "UnblendedCost": {
+                "Amount": "32.8170211619",
+                "Unit": "USD"
+              }
+            }
+          },
+          {
+            "Keys": [
+              "Amazon Relational Database Service",
+              "Usage"
+            ],
+            "Metrics": {
+              "UnblendedCost": {
+                "Amount": "212.3829022139",
+                "Unit": "USD"
+              }
+            }
+          },
+          {
+            "Keys": [
+              "Amazon Route 53",
+              "Usage"
+            ],
+            "Metrics": {
+              "UnblendedCost": {
+                "Amount": "1.5145888",
+                "Unit": "USD"
+              }
+            }
+          },
+          {
+            "Keys": [
+              "Amazon Simple Notification Service",
+              "Usage"
+            ],
+            "Metrics": {
+              "UnblendedCost": {
+                "Amount": "0",
+                "Unit": "USD"
+              }
+            }
+          },
+          {
+            "Keys": [
+              "Amazon Simple Storage Service",
+              "Usage"
+            ],
+            "Metrics": {
+              "UnblendedCost": {
+                "Amount": "0.0882471666",
+                "Unit": "USD"
+              }
+            }
+          },
+          {
+            "Keys": [
+              "Amazon Virtual Private Cloud",
+              "Usage"
+            ],
+            "Metrics": {
+              "UnblendedCost": {
+                "Amount": "34.334109795",
+                "Unit": "USD"
+              }
+            }
+          },
+          {
+            "Keys": [
+              "AmazonCloudWatch",
+              "Usage"
+            ],
+            "Metrics": {
+              "UnblendedCost": {
+                "Amount": "0",
+                "Unit": "USD"
+              }
+            }
+          },
+          {
+            "Keys": [
+              "Tax",
+              "Tax"
+            ],
+            "Metrics": {
+              "UnblendedCost": {
+                "Amount": "49.32",
+                "Unit": "USD"
+              }
+            }
+          }
+        ],
+        "Estimated": false
+      },
+      {
+        "TimePeriod": {
+          "Start": "2026-04-01",
+          "End": "2026-05-01"
+        },
+        "Total": {},
+        "Groups": [
+          {
+            "Keys": [
+              "AWS CloudTrail",
+              "Usage"
+            ],
+            "Metrics": {
+              "UnblendedCost": {
+                "Amount": "0",
+                "Unit": "USD"
+              }
+            }
+          },
+          {
+            "Keys": [
+              "AWS Glue",
+              "Usage"
+            ],
+            "Metrics": {
+              "UnblendedCost": {
+                "Amount": "0",
+                "Unit": "USD"
+              }
+            }
+          },
+          {
+            "Keys": [
+              "AWS Key Management Service",
+              "Usage"
+            ],
+            "Metrics": {
+              "UnblendedCost": {
+                "Amount": "0",
+                "Unit": "USD"
+              }
+            }
+          },
+          {
+            "Keys": [
+              "AWS Secrets Manager",
+              "Usage"
+            ],
+            "Metrics": {
+              "UnblendedCost": {
+                "Amount": "0.400015032",
+                "Unit": "USD"
+              }
+            }
+          },
+          {
+            "Keys": [
+              "Amazon CloudFront",
+              "Usage"
+            ],
+            "Metrics": {
+              "UnblendedCost": {
+                "Amount": "0",
+                "Unit": "USD"
+              }
+            }
+          },
+          {
+            "Keys": [
+              "Amazon EC2 Container Registry (ECR)",
+              "Usage"
+            ],
+            "Metrics": {
+              "UnblendedCost": {
+                "Amount": "0.093475728",
+                "Unit": "USD"
+              }
+            }
+          },
+          {
+            "Keys": [
+              "EC2 - Other",
+              "Usage"
+            ],
+            "Metrics": {
+              "UnblendedCost": {
+                "Amount": "4.79999988",
+                "Unit": "USD"
+              }
+            }
+          },
+          {
+            "Keys": [
+              "Amazon Elastic Container Service",
+              "Usage"
+            ],
+            "Metrics": {
+              "UnblendedCost": {
+                "Amount": "20.4416628232",
+                "Unit": "USD"
+              }
+            }
+          },
+          {
+            "Keys": [
+              "Amazon Elastic Load Balancing",
+              "Usage"
+            ],
+            "Metrics": {
+              "UnblendedCost": {
+                "Amount": "16.2086444573",
+                "Unit": "USD"
+              }
+            }
+          },
+          {
+            "Keys": [
+              "Amazon Relational Database Service",
+              "Usage"
+            ],
+            "Metrics": {
+              "UnblendedCost": {
+                "Amount": "63.6107806567",
+                "Unit": "USD"
+              }
+            }
+          },
+          {
+            "Keys": [
+              "Amazon Route 53",
+              "Usage"
+            ],
+            "Metrics": {
+              "UnblendedCost": {
+                "Amount": "1.5123996",
+                "Unit": "USD"
+              }
+            }
+          },
+          {
+            "Keys": [
+              "Amazon Simple Notification Service",
+              "Usage"
+            ],
+            "Metrics": {
+              "UnblendedCost": {
+                "Amount": "0",
+                "Unit": "USD"
+              }
+            }
+          },
+          {
+            "Keys": [
+              "Amazon Simple Storage Service",
+              "Usage"
+            ],
+            "Metrics": {
+              "UnblendedCost": {
+                "Amount": "0.0770082978",
+                "Unit": "USD"
+              }
+            }
+          },
+          {
+            "Keys": [
+              "Amazon Virtual Private Cloud",
+              "Usage"
+            ],
+            "Metrics": {
+              "UnblendedCost": {
+                "Amount": "14.40740281",
+                "Unit": "USD"
+              }
+            }
+          },
+          {
+            "Keys": [
+              "AmazonCloudWatch",
+              "Usage"
+            ],
+            "Metrics": {
+              "UnblendedCost": {
+                "Amount": "0",
+                "Unit": "USD"
+              }
+            }
+          },
+          {
+            "Keys": [
+              "Tax",
+              "Tax"
+            ],
+            "Metrics": {
+              "UnblendedCost": {
+                "Amount": "12.15",
+                "Unit": "USD"
+              }
+            }
+          }
+        ],
+        "Estimated": false
+      },
+      {
+        "TimePeriod": {
+          "Start": "2026-05-01",
+          "End": "2026-06-01"
+        },
+        "Total": {},
+        "Groups": [
+          {
+            "Keys": [
+              "AWS CloudTrail",
+              "Usage"
+            ],
+            "Metrics": {
+              "UnblendedCost": {
+                "Amount": "0",
+                "Unit": "USD"
+              }
+            }
+          },
+          {
+            "Keys": [
+              "AWS Glue",
+              "Usage"
+            ],
+            "Metrics": {
+              "UnblendedCost": {
+                "Amount": "0",
+                "Unit": "USD"
+              }
+            }
+          },
+          {
+            "Keys": [
+              "AWS Key Management Service",
+              "Usage"
+            ],
+            "Metrics": {
+              "UnblendedCost": {
+                "Amount": "0",
+                "Unit": "USD"
+              }
+            }
+          },
+          {
+            "Keys": [
+              "AWS Secrets Manager",
+              "Usage"
+            ],
+            "Metrics": {
+              "UnblendedCost": {
+                "Amount": "0.4000199936",
+                "Unit": "USD"
+              }
+            }
+          },
+          {
+            "Keys": [
+              "Amazon CloudFront",
+              "Usage"
+            ],
+            "Metrics": {
+              "UnblendedCost": {
+                "Amount": "0",
+                "Unit": "USD"
+              }
+            }
+          },
+          {
+            "Keys": [
+              "Amazon EC2 Container Registry (ECR)",
+              "Usage"
+            ],
+            "Metrics": {
+              "UnblendedCost": {
+                "Amount": "0.0934757136",
+                "Unit": "USD"
+              }
+            }
+          },
+          {
+            "Keys": [
+              "EC2 - Other",
+              "Usage"
+            ],
+            "Metrics": {
+              "UnblendedCost": {
+                "Amount": "4.800000072",
+                "Unit": "USD"
+              }
+            }
+          },
+          {
+            "Keys": [
+              "Amazon Elastic Container Service",
+              "Usage"
+            ],
+            "Metrics": {
+              "UnblendedCost": {
+                "Amount": "21.1232967978",
+                "Unit": "USD"
+              }
+            }
+          },
+          {
+            "Keys": [
+              "Amazon Elastic Load Balancing",
+              "Usage"
+            ],
+            "Metrics": {
+              "UnblendedCost": {
+                "Amount": "16.7487261648",
+                "Unit": "USD"
+              }
+            }
+          },
+          {
+            "Keys": [
+              "Amazon Relational Database Service",
+              "Usage"
+            ],
+            "Metrics": {
+              "UnblendedCost": {
+                "Amount": "65.5040000352",
+                "Unit": "USD"
+              }
+            }
+          },
+          {
+            "Keys": [
+              "Amazon Route 53",
+              "Usage"
+            ],
+            "Metrics": {
+              "UnblendedCost": {
+                "Amount": "1.5151032",
+                "Unit": "USD"
+              }
+            }
+          },
+          {
+            "Keys": [
+              "Amazon Simple Notification Service",
+              "Usage"
+            ],
+            "Metrics": {
+              "UnblendedCost": {
+                "Amount": "0",
+                "Unit": "USD"
+              }
+            }
+          },
+          {
+            "Keys": [
+              "Amazon Simple Storage Service",
+              "Usage"
+            ],
+            "Metrics": {
+              "UnblendedCost": {
+                "Amount": "0.0789996628",
+                "Unit": "USD"
+              }
+            }
+          },
+          {
+            "Keys": [
+              "Amazon Virtual Private Cloud",
+              "Usage"
+            ],
+            "Metrics": {
+              "UnblendedCost": {
+                "Amount": "14.89590141",
+                "Unit": "USD"
+              }
+            }
+          },
+          {
+            "Keys": [
+              "AmazonCloudWatch",
+              "Usage"
+            ],
+            "Metrics": {
+              "UnblendedCost": {
+                "Amount": "0",
+                "Unit": "USD"
+              }
+            }
+          },
+          {
+            "Keys": [
+              "Tax",
+              "Tax"
+            ],
+            "Metrics": {
+              "UnblendedCost": {
+                "Amount": "12.52",
+                "Unit": "USD"
+              }
+            }
+          }
+        ],
+        "Estimated": false
+      },
+      {
+        "TimePeriod": {
+          "Start": "2026-06-01",
+          "End": "2026-07-01"
+        },
+        "Total": {},
+        "Groups": [
+          {
+            "Keys": [
+              "AWS CloudTrail",
+              "Usage"
+            ],
+            "Metrics": {
+              "UnblendedCost": {
+                "Amount": "0",
+                "Unit": "USD"
+              }
+            }
+          },
+          {
+            "Keys": [
+              "AWS Glue",
+              "Usage"
+            ],
+            "Metrics": {
+              "UnblendedCost": {
+                "Amount": "0",
+                "Unit": "USD"
+              }
+            }
+          },
+          {
+            "Keys": [
+              "AWS Key Management Service",
+              "Usage"
+            ],
+            "Metrics": {
+              "UnblendedCost": {
+                "Amount": "0",
+                "Unit": "USD"
+              }
+            }
+          },
+          {
+            "Keys": [
+              "AWS Secrets Manager",
+              "Usage"
+            ],
+            "Metrics": {
+              "UnblendedCost": {
+                "Amount": "0.400010032",
+                "Unit": "USD"
+              }
+            }
+          },
+          {
+            "Keys": [
+              "Amazon CloudFront",
+              "Usage"
+            ],
+            "Metrics": {
+              "UnblendedCost": {
+                "Amount": "0",
+                "Unit": "USD"
+              }
+            }
+          },
+          {
+            "Keys": [
+              "Amazon EC2 Container Registry (ECR)",
+              "Usage"
+            ],
+            "Metrics": {
+              "UnblendedCost": {
+                "Amount": "0.093475728",
+                "Unit": "USD"
+              }
+            }
+          },
+          {
+            "Keys": [
+              "EC2 - Other",
+              "Usage"
+            ],
+            "Metrics": {
+              "UnblendedCost": {
+                "Amount": "4.79999988",
+                "Unit": "USD"
+              }
+            }
+          },
+          {
+            "Keys": [
+              "Amazon Elastic Container Service",
+              "Usage"
+            ],
+            "Metrics": {
+              "UnblendedCost": {
+                "Amount": "20.4413468124",
+                "Unit": "USD"
+              }
+            }
+          },
+          {
+            "Keys": [
+              "Amazon Elastic Load Balancing",
+              "Usage"
+            ],
+            "Metrics": {
+              "UnblendedCost": {
+                "Amount": "16.2239628232",
+                "Unit": "USD"
+              }
+            }
+          },
+          {
+            "Keys": [
+              "Amazon Relational Database Service",
+              "Usage"
+            ],
+            "Metrics": {
+              "UnblendedCost": {
+                "Amount": "63.560000016",
+                "Unit": "USD"
+              }
+            }
+          },
+          {
+            "Keys": [
+              "Amazon Route 53",
+              "Usage"
+            ],
+            "Metrics": {
+              "UnblendedCost": {
+                "Amount": "1.513262",
+                "Unit": "USD"
+              }
+            }
+          },
+          {
+            "Keys": [
+              "Amazon Simple Storage Service",
+              "Usage"
+            ],
+            "Metrics": {
+              "UnblendedCost": {
+                "Amount": "0.0775941968",
+                "Unit": "USD"
+              }
+            }
+          },
+          {
+            "Keys": [
+              "Amazon Virtual Private Cloud",
+              "Usage"
+            ],
+            "Metrics": {
+              "UnblendedCost": {
+                "Amount": "14.411893065",
+                "Unit": "USD"
+              }
+            }
+          },
+          {
+            "Keys": [
+              "AmazonCloudWatch",
+              "Usage"
+            ],
+            "Metrics": {
+              "UnblendedCost": {
+                "Amount": "0",
+                "Unit": "USD"
+              }
+            }
+          },
+          {
+            "Keys": [
+              "Tax",
+              "Tax"
+            ],
+            "Metrics": {
+              "UnblendedCost": {
+                "Amount": "12.15",
+                "Unit": "USD"
+              }
+            }
+          }
+        ],
+        "Estimated": false
+      },
+      {
+        "TimePeriod": {
+          "Start": "2026-07-01",
+          "End": "2026-08-01"
+        },
+        "Total": {},
+        "Groups": [
+          {
+            "Keys": [
+              "AWS CloudTrail",
+              "Usage"
+            ],
+            "Metrics": {
+              "UnblendedCost": {
+                "Amount": "0",
+                "Unit": "USD"
+              }
+            }
+          },
+          {
+            "Keys": [
+              "AWS Cost Explorer",
+              "Usage"
+            ],
+            "Metrics": {
+              "UnblendedCost": {
+                "Amount": "0.01",
+                "Unit": "USD"
+              }
+            }
+          },
+          {
+            "Keys": [
+              "AWS Glue",
+              "Usage"
+            ],
+            "Metrics": {
+              "UnblendedCost": {
+                "Amount": "0",
+                "Unit": "USD"
+              }
+            }
+          },
+          {
+            "Keys": [
+              "AWS Key Management Service",
+              "Usage"
+            ],
+            "Metrics": {
+              "UnblendedCost": {
+                "Amount": "0",
+                "Unit": "USD"
+              }
+            }
+          },
+          {
+            "Keys": [
+              "AWS Secrets Manager",
+              "Usage"
+            ],
+            "Metrics": {
+              "UnblendedCost": {
+                "Amount": "0.4000099936",
+                "Unit": "USD"
+              }
+            }
+          },
+          {
+            "Keys": [
+              "Amazon CloudFront",
+              "Usage"
+            ],
+            "Metrics": {
+              "UnblendedCost": {
+                "Amount": "0",
+                "Unit": "USD"
+              }
+            }
+          },
+          {
+            "Keys": [
+              "Amazon EC2 Container Registry (ECR)",
+              "Usage"
+            ],
+            "Metrics": {
+              "UnblendedCost": {
+                "Amount": "0.0934757136",
+                "Unit": "USD"
+              }
+            }
+          },
+          {
+            "Keys": [
+              "EC2 - Other",
+              "Usage"
+            ],
+            "Metrics": {
+              "UnblendedCost": {
+                "Amount": "4.800000072",
+                "Unit": "USD"
+              }
+            }
+          },
+          {
+            "Keys": [
+              "Amazon Elastic Container Service",
+              "Usage"
+            ],
+            "Metrics": {
+              "UnblendedCost": {
+                "Amount": "21.1225929581",
+                "Unit": "USD"
+              }
+            }
+          },
+          {
+            "Keys": [
+              "Amazon Elastic Load Balancing",
+              "Usage"
+            ],
+            "Metrics": {
+              "UnblendedCost": {
+                "Amount": "16.7545752537",
+                "Unit": "USD"
+              }
+            }
+          },
+          {
+            "Keys": [
+              "Amazon Relational Database Service",
+              "Usage"
+            ],
+            "Metrics": {
+              "UnblendedCost": {
+                "Amount": "65.5040000352",
+                "Unit": "USD"
+              }
+            }
+          },
+          {
+            "Keys": [
+              "Amazon Route 53",
+              "Usage"
+            ],
+            "Metrics": {
+              "UnblendedCost": {
+                "Amount": "1.5131384",
+                "Unit": "USD"
+              }
+            }
+          },
+          {
+            "Keys": [
+              "Amazon Simple Storage Service",
+              "Usage"
+            ],
+            "Metrics": {
+              "UnblendedCost": {
+                "Amount": "0.0817191607",
+                "Unit": "USD"
+              }
+            }
+          },
+          {
+            "Keys": [
+              "Amazon Virtual Private Cloud",
+              "Usage"
+            ],
+            "Metrics": {
+              "UnblendedCost": {
+                "Amount": "14.88885972",
+                "Unit": "USD"
+              }
+            }
+          },
+          {
+            "Keys": [
+              "AmazonCloudWatch",
+              "Usage"
+            ],
+            "Metrics": {
+              "UnblendedCost": {
+                "Amount": "0",
+                "Unit": "USD"
+              }
+            }
+          },
+          {
+            "Keys": [
+              "Tax",
+              "Tax"
+            ],
+            "Metrics": {
+              "UnblendedCost": {
+                "Amount": "12.52",
+                "Unit": "USD"
+              }
+            }
+          }
+        ],
+        "Estimated": false
+      },
+      {
+        "TimePeriod": {
+          "Start": "2026-08-01",
+          "End": "2026-09-01"
+        },
+        "Total": {},
+        "Groups": [
+          {
+            "Keys": [
+              "AWS CloudTrail",
+              "Usage"
+            ],
+            "Metrics": {
+              "UnblendedCost": {
+                "Amount": "0",
+                "Unit": "USD"
+              }
+            }
+          },
+          {
+            "Keys": [
+              "AWS Glue",
+              "Usage"
+            ],
+            "Metrics": {
+              "UnblendedCost": {
+                "Amount": "0",
+                "Unit": "USD"
+              }
+            }
+          },
+          {
+            "Keys": [
+              "AWS Key Management Service",
+              "Usage"
+            ],
+            "Metrics": {
+              "UnblendedCost": {
+                "Amount": "0",
+                "Unit": "USD"
+              }
+            }
+          },
+          {
+            "Keys": [
+              "AWS Secrets Manager",
+              "Usage"
+            ],
+            "Metrics": {
+              "UnblendedCost": {
+                "Amount": "0.4000199936",
+                "Unit": "USD"
+              }
+            }
+          },
+          {
+            "Keys": [
+              "Amazon CloudFront",
+              "Usage"
+            ],
+            "Metrics": {
+              "UnblendedCost": {
+                "Amount": "0",
+                "Unit": "USD"
+              }
+            }
+          },
+          {
+            "Keys": [
+              "Amazon EC2 Container Registry (ECR)",
+              "Usage"
+            ],
+            "Metrics": {
+              "UnblendedCost": {
+                "Amount": "0.0934757136",
+                "Unit": "USD"
+              }
+            }
+          },
+          {
+            "Keys": [
+              "EC2 - Other",
+              "Usage"
+            ],
+            "Metrics": {
+              "UnblendedCost": {
+                "Amount": "4.800000072",
+                "Unit": "USD"
+              }
+            }
+          },
+          {
+            "Keys": [
+              "Amazon Elastic Container Service",
+              "Usage"
+            ],
+            "Metrics": {
+              "UnblendedCost": {
+                "Amount": "21.1230609642",
+                "Unit": "USD"
+              }
+            }
+          },
+          {
+            "Keys": [
+              "Amazon Elastic Load Balancing",
+              "Usage"
+            ],
+            "Metrics": {
+              "UnblendedCost": {
+                "Amount": "16.7538824001",
+                "Unit": "USD"
+              }
+            }
+          },
+          {
+            "Keys": [
+              "Amazon Relational Database Service",
+              "Usage"
+            ],
+            "Metrics": {
+              "UnblendedCost": {
+                "Amount": "65.5040000352",
+                "Unit": "USD"
+              }
+            }
+          },
+          {
+            "Keys": [
+              "Amazon Route 53",
+              "Usage"
+            ],
+            "Metrics": {
+              "UnblendedCost": {
+                "Amount": "1.5137776",
+                "Unit": "USD"
+              }
+            }
+          },
+          {
+            "Keys": [
+              "Amazon Simple Storage Service",
+              "Usage"
+            ],
+            "Metrics": {
+              "UnblendedCost": {
+                "Amount": "0.081559702",
+                "Unit": "USD"
+              }
+            }
+          },
+          {
+            "Keys": [
+              "Amazon Virtual Private Cloud",
+              "Usage"
+            ],
+            "Metrics": {
+              "UnblendedCost": {
+                "Amount": "14.890365285",
+                "Unit": "USD"
+              }
+            }
+          },
+          {
+            "Keys": [
+              "AmazonCloudWatch",
+              "Usage"
+            ],
+            "Metrics": {
+              "UnblendedCost": {
+                "Amount": "0",
+                "Unit": "USD"
+              }
+            }
+          },
+          {
+            "Keys": [
+              "Tax",
+              "Tax"
+            ],
+            "Metrics": {
+              "UnblendedCost": {
+                "Amount": "12.52",
+                "Unit": "USD"
+              }
+            }
+          }
+        ],
+        "Estimated": false
+      },
+      {
+        "TimePeriod": {
+          "Start": "2026-09-01",
+          "End": "2026-10-01"
+        },
+        "Total": {},
+        "Groups": [
+          {
+            "Keys": [
+              "AWS Certificate Manager",
+              "Usage"
+            ],
+            "Metrics": {
+              "UnblendedCost": {
+                "Amount": "0",
+                "Unit": "USD"
+              }
+            }
+          },
+          {
+            "Keys": [
+              "AWS CloudTrail",
+              "Usage"
+            ],
+            "Metrics": {
+              "UnblendedCost": {
+                "Amount": "0",
+                "Unit": "USD"
+              }
+            }
+          },
+          {
+            "Keys": [
+              "AWS Glue",
+              "Usage"
+            ],
+            "Metrics": {
+              "UnblendedCost": {
+                "Amount": "0",
+                "Unit": "USD"
+              }
+            }
+          },
+          {
+            "Keys": [
+              "AWS Key Management Service",
+              "Usage"
+            ],
+            "Metrics": {
+              "UnblendedCost": {
+                "Amount": "0",
+                "Unit": "USD"
+              }
+            }
+          },
+          {
+            "Keys": [
+              "AWS Secrets Manager",
+              "Usage"
+            ],
+            "Metrics": {
+              "UnblendedCost": {
+                "Amount": "0.400020032",
+                "Unit": "USD"
+              }
+            }
+          },
+          {
+            "Keys": [
+              "Amazon CloudFront",
+              "Usage"
+            ],
+            "Metrics": {
+              "UnblendedCost": {
+                "Amount": "0",
+                "Unit": "USD"
+              }
+            }
+          },
+          {
+            "Keys": [
+              "Amazon EC2 Container Registry (ECR)",
+              "Usage"
+            ],
+            "Metrics": {
+              "UnblendedCost": {
+                "Amount": "0.093475728",
+                "Unit": "USD"
+              }
+            }
+          },
+          {
+            "Keys": [
+              "EC2 - Other",
+              "Usage"
+            ],
+            "Metrics": {
+              "UnblendedCost": {
+                "Amount": "4.79999988",
+                "Unit": "USD"
+              }
+            }
+          },
+          {
+            "Keys": [
+              "Amazon Elastic Container Service",
+              "Usage"
+            ],
+            "Metrics": {
+              "UnblendedCost": {
+                "Amount": "20.4417972662",
+                "Unit": "USD"
+              }
+            }
+          },
+          {
+            "Keys": [
+              "Amazon Elastic Load Balancing",
+              "Usage"
+            ],
+            "Metrics": {
+              "UnblendedCost": {
+                "Amount": "16.2093488244",
+                "Unit": "USD"
+              }
+            }
+          },
+          {
+            "Keys": [
+              "Amazon Relational Database Service",
+              "Usage"
+            ],
+            "Metrics": {
+              "UnblendedCost": {
+                "Amount": "63.560000016",
+                "Unit": "USD"
+              }
+            }
+          },
+          {
+            "Keys": [
+              "Amazon Route 53",
+              "Usage"
+            ],
+            "Metrics": {
+              "UnblendedCost": {
+                "Amount": "1.5163448",
+                "Unit": "USD"
+              }
+            }
+          },
+          {
+            "Keys": [
+              "Amazon Simple Storage Service",
+              "Usage"
+            ],
+            "Metrics": {
+              "UnblendedCost": {
+                "Amount": "0.0811894269",
+                "Unit": "USD"
+              }
+            }
+          },
+          {
+            "Keys": [
+              "Amazon Virtual Private Cloud",
+              "Usage"
+            ],
+            "Metrics": {
+              "UnblendedCost": {
+                "Amount": "14.409020855",
+                "Unit": "USD"
+              }
+            }
+          },
+          {
+            "Keys": [
+              "AmazonCloudWatch",
+              "Usage"
+            ],
+            "Metrics": {
+              "UnblendedCost": {
+                "Amount": "0",
+                "Unit": "USD"
+              }
+            }
+          },
+          {
+            "Keys": [
+              "Tax",
+              "Tax"
+            ],
+            "Metrics": {
+              "UnblendedCost": {
+                "Amount": "12.15",
+                "Unit": "USD"
+              }
+            }
+          }
+        ],
+        "Estimated": false
+      },
+      {
+        "TimePeriod": {
+          "Start": "2026-10-01",
+          "End": "2026-10-09"
+        },
+        "Total": {},
+        "Groups": [
+          {
+            "Keys": [
+              "AWS CloudTrail",
+              "Usage"
+            ],
+            "Metrics": {
+              "UnblendedCost": {
+                "Amount": "0",
+                "Unit": "USD"
+              }
+            }
+          },
+          {
+            "Keys": [
+              "AWS Glue",
+              "Usage"
+            ],
+            "Metrics": {
+              "UnblendedCost": {
+                "Amount": "0",
+                "Unit": "USD"
+              }
+            }
+          },
+          {
+            "Keys": [
+              "AWS Key Management Service",
+              "Usage"
+            ],
+            "Metrics": {
+              "UnblendedCost": {
+                "Amount": "0",
+                "Unit": "USD"
+              }
+            }
+          },
+          {
+            "Keys": [
+              "AWS Secrets Manager",
+              "Usage"
+            ],
+            "Metrics": {
+              "UnblendedCost": {
+                "Amount": "0.0795698912",
+                "Unit": "USD"
+              }
+            }
+          },
+          {
+            "Keys": [
+              "Amazon CloudFront",
+              "Usage"
+            ],
+            "Metrics": {
+              "UnblendedCost": {
+                "Amount": "0",
+                "Unit": "USD"
+              }
+            }
+          },
+          {
+            "Keys": [
+              "Amazon EC2 Container Registry (ECR)",
+              "Usage"
+            ],
+            "Metrics": {
+              "UnblendedCost": {
+                "Amount": "0.0185946312",
+                "Unit": "USD"
+              }
+            }
+          },
+          {
+            "Keys": [
+              "EC2 - Other",
+              "Usage"
+            ],
+            "Metrics": {
+              "UnblendedCost": {
+                "Amount": "0.941935498",
+                "Unit": "USD"
+              }
+            }
+          },
+          {
+            "Keys": [
+              "Amazon Elastic Container Service",
+              "Usage"
+            ],
+            "Metrics": {
+              "UnblendedCost": {
+                "Amount": "4.2021774916",
+                "Unit": "USD"
+              }
+            }
+          },
+          {
+            "Keys": [
+              "Amazon Elastic Load Balancing",
+              "Usage"
+            ],
+            "Metrics": {
+              "UnblendedCost": {
+                "Amount": "3.3309473483",
+                "Unit": "USD"
+              }
+            }
+          },
+          {
+            "Keys": [
+              "Amazon Relational Database Service",
+              "Usage"
+            ],
+            "Metrics": {
+              "UnblendedCost": {
+                "Amount": "12.945844093",
+                "Unit": "USD"
+              }
+            }
+          },
+          {
+            "Keys": [
+              "Amazon Route 53",
+              "Usage"
+            ],
+            "Metrics": {
+              "UnblendedCost": {
+                "Amount": "1.503364",
+                "Unit": "USD"
+              }
+            }
+          },
+          {
+            "Keys": [
+              "Amazon Simple Storage Service",
+              "Usage"
+            ],
+            "Metrics": {
+              "UnblendedCost": {
+                "Amount": "0.0163231318",
+                "Unit": "USD"
+              }
+            }
+          },
+          {
+            "Keys": [
+              "Amazon Virtual Private Cloud",
+              "Usage"
+            ],
+            "Metrics": {
+              "UnblendedCost": {
+                "Amount": "2.96424723",
+                "Unit": "USD"
+              }
+            }
+          },
+          {
+            "Keys": [
+              "AmazonCloudWatch",
+              "Usage"
+            ],
+            "Metrics": {
+              "UnblendedCost": {
+                "Amount": "0",
+                "Unit": "USD"
+              }
+            }
+          },
+          {
+            "Keys": [
+              "Tax",
+              "Tax"
+            ],
+            "Metrics": {
+              "UnblendedCost": {
+                "Amount": "2.59",
+                "Unit": "USD"
+              }
+            }
+          }
+        ],
+        "Estimated": true
+      }
+    ],
+    "DimensionValueAttributes": []
+  }
+}

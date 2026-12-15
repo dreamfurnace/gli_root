@@ -1,0 +1,45 @@
+{
+  "queried_at_utc": "2026-10-07T15:14:04.197781+00:00",
+  "command": [
+    "aws",
+    "rds",
+    "describe-db-instances",
+    "--query",
+    "DBInstances[].{Id:DBInstanceIdentifier,Arn:DBInstanceArn,Database:DBName,MasterUsername:MasterUsername,Status:DBInstanceStatus,Class:DBInstanceClass,MultiAZ:MultiAZ,Endpoint:Endpoint.Address,Port:Endpoint.Port}",
+    "--profile",
+    "gli-secure",
+    "--output",
+    "json",
+    "--cli-connect-timeout",
+    "5",
+    "--cli-read-timeout",
+    "30",
+    "--region",
+    "ap-northeast-2"
+  ],
+  "exit_code": 0,
+  "data": [
+    {
+      "Id": "gli-db-production",
+      "Arn": "arn:aws:rds:ap-northeast-2:917891822317:db:gli-db-production",
+      "Database": "gli",
+      "MasterUsername": "glidbadmin",
+      "Status": "available",
+      "Class": "db.t4g.micro",
+      "MultiAZ": false,
+      "Endpoint": "gli-db-production.cp4ems4wqez2.ap-northeast-2.rds.amazonaws.com",
+      "Port": 5432
+    },
+    {
+      "Id": "gli-db-staging",
+      "Arn": "arn:aws:rds:ap-northeast-2:917891822317:db:gli-db-staging",
+      "Database": "gli",
+      "MasterUsername": "glidbadmin",
+      "Status": "available",
+      "Class": "db.t3.small",
+      "MultiAZ": false,
+      "Endpoint": "gli-db-staging.cp4ems4wqez2.ap-northeast-2.rds.amazonaws.com",
+      "Port": 5432
+    }
+  ]
+}

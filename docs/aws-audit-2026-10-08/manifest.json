@@ -1,0 +1,104 @@
+{
+  "recorded_at_utc": "2026-10-07T15:18:23.391938+00:00",
+  "account": "917891822317",
+  "live_identity_verified": true,
+  "billing_monthly_detail_reconciled": true,
+  "files": [
+    {
+      "name": "README.md",
+      "sha256": "85bebe114f7bb80846c1e6bf86d42d800b3482cad7b7726c91457b4f6f0748c7"
+    },
+    {
+      "name": "albs.json",
+      "sha256": "59ffe297692e53d4d1e35fd44796a2f54dce678e65ef714f5fcfec6b7ed669c6"
+    },
+    {
+      "name": "cloudfront.json",
+      "sha256": "81644f4e12267d7ab2d3165419be7d7f8369f03fecb9e8569ae4823a3e1410d4"
+    },
+    {
+      "name": "cost-summary.json",
+      "sha256": "429e4f9fc02de54fff6720c5aa2f04c144345b0471d3bab956c220ace3ba04f0"
+    },
+    {
+      "name": "cost_monthly_service_record.json",
+      "sha256": "251dde2c314f8149bb643f64343cf3843ce015d5eaa35cab076f7c34c64b1f25"
+    },
+    {
+      "name": "cost_monthly_totals.json",
+      "sha256": "8ebff27ca90283672d42d824f7ef1ef7af490ee90427a68a952e9de4fed1bcbe"
+    },
+    {
+      "name": "db_config_production_redacted.json",
+      "sha256": "98861b400c39ca04795c0bb69c9e52ba7bdf7add73342ff68463df689bf71dcf"
+    },
+    {
+      "name": "db_config_staging_redacted.json",
+      "sha256": "0691e585f9ee859b1261b616305f3578ab7a579209ceaa3d95cfe636a448d815"
+    },
+    {
+      "name": "dns_glibiz.json",
+      "sha256": "10de12ae125f2b780fbede751310ebb293ba08ee5a4e231e40d902f511d38b96"
+    },
+    {
+      "name": "dns_zones.json",
+      "sha256": "f8666c7cb7781d8fed3417c2392b85f153017f3e90597b112c756f7d0076e32c"
+    },
+    {
+      "name": "ecs_cluster_details.json",
+      "sha256": "2e74e2e4806ffee28054b7cb2861430fe42f1ee880928aedd6c8eedf802563a2"
+    },
+    {
+      "name": "ecs_clusters.json",
+      "sha256": "4d3f7a75ec0e23e07aa45b58658726d59db88fd74042ff5d070b22b4c09acd23"
+    },
+    {
+      "name": "ecs_services.json",
+      "sha256": "434248979c0d97695469c8c96fc34a7af2591e25833fcf60df3570710f5597c5"
+    },
+    {
+      "name": "iam_gli.json",
+      "sha256": "96a53d8a0817b9fc6e4abd36670bd2282a7e6ac36ea1e51a4aeafe9667d77263"
+    },
+    {
+      "name": "iam_gli_secure.json",
+      "sha256": "0d7e5b9941e780a4e7d082d211ab961686ab2d191ab0b0220798eee09fc1b565"
+    },
+    {
+      "name": "identity.json",
+      "sha256": "2da54ad679eff081b4aaf24c0c692cb0db00bb1721147b925f56b83ee1bbb64c"
+    },
+    {
+      "name": "monthly-account-costs.csv",
+      "sha256": "a800338674fb767a50f606e3ba27966f5efe712b5d873dddd41c48919b19fac9"
+    },
+    {
+      "name": "monthly-service-record-costs.csv",
+      "sha256": "25edd8c06468ecc35167884a37d1f6f7b06bf597c0cecc33026b06a3ebc0c169"
+    },
+    {
+      "name": "production_cf_admin.json",
+      "sha256": "6c589210266dcd86d69f304c6c5e07b394ef9e63203cd390aba62c5ef24412cb"
+    },
+    {
+      "name": "production_cf_user.json",
+      "sha256": "3a35c83f7015ba3d225825838b41f865d1c4da9259c48a2df463925b58933fb2"
+    },
+    {
+      "name": "rds.json",
+      "sha256": "e22a66395f98a6e4bf832d74f2fb945f66eb46c9d8f645d6061b6679ac322ac3"
+    },
+    {
+      "name": "s3_buckets.json",
+      "sha256": "b74f0a4fe345d71ca472cc00f5a93bab57900dd476bfe4b5cf64548a637d2d0c"
+    },
+    {
+      "name": "service-totals.csv",
+      "sha256": "e478237f26a8d305dac254b2e457709cab6e5004fb4b688e74f2a45de8490fc7"
+    },
+    {
+      "name": "staging_service.json",
+      "sha256": "5f6a6f372f2d3292ac538f078b636a29f134c7b28282359656b388fb1d4dcb7f"
+    }
+  ]
+}

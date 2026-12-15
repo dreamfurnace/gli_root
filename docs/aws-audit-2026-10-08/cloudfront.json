@@ -1,0 +1,63 @@
+{
+  "queried_at_utc": "2026-10-07T15:14:04.964655+00:00",
+  "command": [
+    "aws",
+    "cloudfront",
+    "list-distributions",
+    "--query",
+    "DistributionList.Items[].{Id:Id,Arn:ARN,Aliases:Aliases.Items,Origins:Origins.Items[].DomainName,Enabled:Enabled,Status:Status,Domain:DomainName}",
+    "--profile",
+    "gli-secure",
+    "--output",
+    "json",
+    "--cli-connect-timeout",
+    "5",
+    "--cli-read-timeout",
+    "30",
+    "--region",
+    "ap-northeast-2"
+  ],
+  "exit_code": 0,
+  "data": [
+    {
+      "Id": "E2M2F8O36YCDX",
+      "Arn": "arn:aws:cloudfront::917891822317:distribution/E2M2F8O36YCDX",
+      "Aliases": [
+        "stg.glibiz.com"
+      ],
+      "Origins": [
+        "gli-user-frontend-staging.s3.ap-northeast-2.amazonaws.com"
+      ],
+      "Enabled": true,
+      "Status": "Deployed",
+      "Domain": "dzoq5270b79br.cloudfront.net"
+    },
+    {
+      "Id": "E1UMP4GMPQCQ0G",
+      "Arn": "arn:aws:cloudfront::917891822317:distribution/E1UMP4GMPQCQ0G",
+      "Aliases": [
+        "stg-admin.glibiz.com"
+      ],
+      "Origins": [
+        "gli-admin-frontend-staging.s3.ap-northeast-2.amazonaws.com"
+      ],
+      "Enabled": true,
+      "Status": "Deployed",
+      "Domain": "d3aube30ngvtmc.cloudfront.net"
+    },
+    {
+      "Id": "E2BGSAPKUG20BY",
+      "Arn": "arn:aws:cloudfront::917891822317:distribution/E2BGSAPKUG20BY",
+      "Aliases": [
+        "www.gligateway.com",
+        "gligateway.com"
+      ],
+      "Origins": [
+        "gligateway-user-frontend.s3.ap-northeast-2.amazonaws.com"
+      ],
+      "Enabled": true,
+      "Status": "Deployed",
+      "Domain": "d2p4dpu7oiyx5f.cloudfront.net"
+    }
+  ]
+}

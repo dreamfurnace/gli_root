@@ -1,0 +1,26 @@
+{
+  "account_id": "917891822317",
+  "metric": "UnblendedCost",
+  "currency": "USD",
+  "data_scope": "all regions and services in linked account; all projects",
+  "start_inclusive": "2025-09-01",
+  "end_exclusive_requested": "2026-10-09",
+  "queried_at_utc": "2026-10-07T15:14:55.535694+00:00",
+  "actual_data_note": "Requested end includes future hours relative to query; October is estimated and only contains costs AWS has posted as of query time. Not complete through October 8 or 9.",
+  "total_raw_usd": "6523.8039332564",
+  "total_rounded_usd": "6523.80",
+  "non_estimated_through_2026_09_raw_usd": "6495.2109299413",
+  "non_estimated_through_2026_09_rounded_usd": "6495.21",
+  "record_type_totals_raw_usd": {
+    "Usage": "6168.7741166641",
+    "Credit": "-238.1001834077",
+    "Tax": "593.13"
+  },
+  "detail_rows": 219,
+  "monthly_periods": 14,
+  "pagination_complete": true,
+  "monthly_detail_reconciled": true,
+  "bank_payment_verified": false,
+  "gli_project_allocation_complete": false,
+  "automatic_collection_configured": false
+}
